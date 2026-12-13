@@ -1,0 +1,469 @@
+{
+  "metrics": [
+    "5+_unit_house_value",
+    "divorced",
+    "never_married",
+    "now_married",
+    "pct_student_private_1_8_here",
+    "pct_student_private_1_8_state",
+    "pct_student_private_9_12_here",
+    "pct_student_private_9_12_state",
+    "pct_student_undergrad_here",
+    "pct_student_undergrad_state",
+    "separated",
+    "student_private_1_8_here",
+    "student_private_9_12_here",
+    "student_undergrad_here",
+    "widowed"
+  ],
+  "years": [
+    {
+      "year": 2011,
+      "tables": {
+        "acs5_2011": {
+          "rows": 33120,
+          "moe_changed": 94763
+        },
+        "acs5_place_2011": {
+          "rows": 29517,
+          "moe_changed": 113786
+        },
+        "acs5_county_2011": {
+          "rows": 3221,
+          "moe_changed": 1891
+        },
+        "acs5_state_2011": {
+          "rows": 52,
+          "moe_changed": 0
+        }
+      }
+    },
+    {
+      "year": 2012,
+      "tables": {
+        "acs5_2012": {
+          "rows": 33120,
+          "moe_changed": 92671
+        },
+        "acs5_place_2012": {
+          "rows": 29509,
+          "moe_changed": 111579
+        },
+        "acs5_county_2012": {
+          "rows": 3221,
+          "moe_changed": 1781
+        },
+        "acs5_state_2012": {
+          "rows": 52,
+          "moe_changed": 0
+        }
+      }
+    },
+    {
+      "year": 2013,
+      "tables": {
+        "acs5_2013": {
+          "rows": 33120,
+          "moe_changed": 91673
+        },
+        "acs5_place_2013": {
+          "rows": 29509,
+          "moe_changed": 110655
+        },
+        "acs5_county_2013": {
+          "rows": 3221,
+          "moe_changed": 1711
+        },
+        "acs5_state_2013": {
+          "rows": 52,
+          "moe_changed": 0
+        }
+      }
+    },
+    {
+      "year": 2014,
+      "tables": {
+        "acs5_2014": {
+          "rows": 33120,
+          "moe_changed": 90892
+        },
+        "acs5_place_2014": {
+          "rows": 29549,
+          "moe_changed": 110014
+        },
+        "acs5_county_2014": {
+          "rows": 3220,
+          "moe_changed": 1604
+        },
+        "acs5_state_2014": {
+          "rows": 52,
+          "moe_changed": 0
+        }
+      }
+    },
+    {
+      "year": 2015,
+      "tables": {
+        "acs5_2015": {
+          "rows": 33120,
+          "moe_changed": 89629
+        },
+        "acs5_place_2015": {
+          "rows": 29574,
+          "moe_changed": 108966
+        },
+        "acs5_county_2015": {
+          "rows": 3220,
+          "moe_changed": 1537
+        },
+        "acs5_state_2015": {
+          "rows": 52,
+          "moe_changed": 0
+        }
+      }
+    },
+    {
+      "year": 2016,
+      "tables": {
+        "acs5_2016": {
+          "rows": 33120,
+          "moe_changed": 90340
+        },
+        "acs5_place_2016": {
+          "rows": 29574,
+          "moe_changed": 109460
+        },
+        "acs5_county_2016": {
+          "rows": 3220,
+          "moe_changed": 1541
+        },
+        "acs5_state_2016": {
+          "rows": 52,
+          "moe_changed": 0
+        }
+      }
+    },
+    {
+      "year": 2017,
+      "tables": {
+        "acs5_2017": {
+          "rows": 33120,
+          "moe_changed": 91458
+        },
+        "acs5_place_2017": {
+          "rows": 29576,
+          "moe_changed": 110362
+        },
+        "acs5_county_2017": {
+          "rows": 3220,
+          "moe_changed": 1571
+        },
+        "acs5_state_2017": {
+          "rows": 52,
+          "moe_changed": 0
+        }
+      }
+    },
+    {
+      "year": 2018,
+      "tables": {
+        "acs5_2018": {
+          "rows": 33120,
+          "moe_changed": 91960
+        },
+        "acs5_place_2018": {
+          "rows": 29573,
+          "moe_changed": 110787
+        },
+        "acs5_county_2018": {
+          "rows": 3220,
+          "moe_changed": 1589
+        },
+        "acs5_state_2018": {
+          "rows": 52,
+          "moe_changed": 0
+        }
+      }
+    },
+    {
+      "year": 2019,
+      "tables": {
+        "acs5_2019": {
+          "rows": 33120,
+          "moe_changed": 92860
+        },
+        "acs5_place_2019": {
+          "rows": 29573,
+          "moe_changed": 111892
+        },
+        "acs5_county_2019": {
+          "rows": 3220,
+          "moe_changed": 1627
+        },
+        "acs5_state_2019": {
+          "rows": 52,
+          "moe_changed": 0
+        }
+      }
+    },
+    {
+      "year": 2020,
+      "tables": {
+        "acs5_2020": {
+          "rows": 33120,
+          "moe_changed": 95815
+        },
+        "acs5_place_2020": {
+          "rows": 31908,
+          "moe_changed": 128044
+        },
+        "acs5_county_2020": {
+          "rows": 3221,
+          "moe_changed": 1733
+        },
+        "acs5_state_2020": {
+          "rows": 52,
+          "moe_changed": 0
+        }
+      }
+    },
+    {
+      "year": 2021,
+      "tables": {
+        "acs5_2021": {
+          "rows": 33774,
+          "moe_changed": 99078
+        },
+        "acs5_place_2021": {
+          "rows": 31908,
+          "moe_changed": 128210
+        },
+        "acs5_county_2021": {
+          "rows": 3221,
+          "moe_changed": 1717
+        },
+        "acs5_state_2021": {
+          "rows": 52,
+          "moe_changed": 0
+        }
+      }
+    },
+    {
+      "year": 2022,
+      "tables": {
+        "acs5_2022": {
+          "rows": 33774,
+          "moe_changed": 98313
+        },
+        "acs5_place_2022": {
+          "rows": 32186,
+          "moe_changed": 130111
+        },
+        "acs5_county_2022": {
+          "rows": 3222,
+          "moe_changed": 1644
+        },
+        "acs5_state_2022": {
+          "rows": 52,
+          "moe_changed": 0
+        }
+      }
+    },
+    {
+      "year": 2023,
+      "tables": {
+        "acs5_2023": {
+          "rows": 33772,
+          "moe_changed": 97854
+        },
+        "acs5_place_2023": {
+          "rows": 32325,
+          "moe_changed": 130451
+        },
+        "acs5_county_2023": {
+          "rows": 3222,
+          "moe_changed": 1550
+        },
+        "acs5_state_2023": {
+          "rows": 52,
+          "moe_changed": 0
+        }
+      }
+    },
+    {
+      "year": 2024,
+      "tables": {
+        "acs5_2024": {
+          "rows": 33772,
+          "moe_changed": 96719
+        },
+        "acs5_place_2024": {
+          "rows": 32330,
+          "moe_changed": 129507
+        },
+        "acs5_county_2024": {
+          "rows": 3222,
+          "moe_changed": 1429
+        },
+        "acs5_state_2024": {
+          "rows": 52,
+          "moe_changed": 0
+        }
+      }
+    }
+  ],
+  "total_tables": 56,
+  "total_rows_checked": 938722,
+  "total_est_mismatches": 0,
+  "total_moe_cells_checked": 11266848,
+  "total_moe_cells_changed": 2980774,
+  "per_metric_2024_zcta": {
+    "never_married": {
+      "changed_rows": 799,
+      "median_new_over_old": 0.7071,
+      "median_reduction": 11.99,
+      "p95_reduction": 82.84
+    },
+    "now_married": {
+      "changed_rows": 7659,
+      "median_new_over_old": 0.9825,
+      "median_reduction": 0.37,
+      "p95_reduction": 25.43
+    },
+    "separated": {
+      "changed_rows": 7613,
+      "median_new_over_old": 0.7071,
+      "median_reduction": 1.77,
+      "p95_reduction": 21.48
+    },
+    "widowed": {
+      "changed_rows": 2174,
+      "median_new_over_old": 0.7071,
+      "median_reduction": 4.23,
+      "p95_reduction": 41.42
+    },
+    "divorced": {
+      "changed_rows": 1656,
+      "median_new_over_old": 0.7071,
+      "median_reduction": 5.18,
+      "p95_reduction": 57.99
+    },
+    "5+_unit_house_value": {
+      "changed_rows": 405,
+      "median_new_over_old": 0.9639,
+      "median_reduction": 10849.4,
+      "p95_reduction": 100379.85
+    },
+    "student_private_1_8_here": {
+      "changed_rows": 18415,
+      "median_new_over_old": 0.5,
+      "median_reduction": 10.0,
+      "p95_reduction": 15.0
+    },
+    "pct_student_private_1_8_here": {
+      "changed_rows": 14873,
+      "median_new_over_old": 0.593,
+      "median_reduction": 8.27,
+      "p95_reduction": 162.5
+    },
+    "student_private_9_12_here": {
+      "changed_rows": 13175,
+      "median_new_over_old": 0.7072,
+      "median_reduction": 5.38,
+      "p95_reduction": 6.63
+    },
+    "pct_student_private_9_12_here": {
+      "changed_rows": 9195,
+      "median_new_over_old": 0.7071,
+      "median_reduction": 13.44,
+      "p95_reduction": 144.97
+    },
+    "student_undergrad_here": {
+      "changed_rows": 13094,
+      "median_new_over_old": 0.7072,
+      "median_reduction": 5.38,
+      "p95_reduction": 6.21
+    },
+    "pct_student_undergrad_here": {
+      "changed_rows": 7660,
+      "median_new_over_old": 0.7071,
+      "median_reduction": 24.48,
+      "p95_reduction": 248.53
+    }
+  },
+  "per_metric_2024_place": {
+    "never_married": {
+      "changed_rows": 1130,
+      "median_new_over_old": 0.7071,
+      "median_reduction": 11.84,
+      "p95_reduction": 91.13
+    },
+    "now_married": {
+      "changed_rows": 10301,
+      "median_new_over_old": 0.9702,
+      "median_reduction": 0.67,
+      "p95_reduction": 30.95
+    },
+    "separated": {
+      "changed_rows": 10297,
+      "median_new_over_old": 0.7071,
+      "median_reduction": 2.47,
+      "p95_reduction": 24.37
+    },
+    "widowed": {
+      "changed_rows": 2766,
+      "median_new_over_old": 0.7071,
+      "median_reduction": 5.55,
+      "p95_reduction": 52.72
+    },
+    "divorced": {
+      "changed_rows": 2054,
+      "median_new_over_old": 0.7071,
+      "median_reduction": 6.74,
+      "p95_reduction": 59.84
+    },
+    "5+_unit_house_value": {
+      "changed_rows": 268,
+      "median_new_over_old": 0.9656,
+      "median_reduction": 10483.15,
+      "p95_reduction": 138957.18
+    },
+    "student_private_1_8_here": {
+      "changed_rows": 24162,
+      "median_new_over_old": 0.5,
+      "median_reduction": 10.0,
+      "p95_reduction": 15.0
+    },
+    "pct_student_private_1_8_here": {
+      "changed_rows": 20038,
+      "median_new_over_old": 0.5003,
+      "median_reduction": 12.99,
+      "p95_reduction": 200.0
+    },
+    "student_private_9_12_here": {
+      "changed_rows": 17984,
+      "median_new_over_old": 0.7072,
+      "median_reduction": 5.38,
+      "p95_reduction": 6.21
+    },
+    "pct_student_private_9_12_here": {
+      "changed_rows": 12998,
+      "median_new_over_old": 0.7071,
+      "median_reduction": 16.57,
+      "p95_reduction": 193.3
+    },
+    "student_undergrad_here": {
+      "changed_rows": 17387,
+      "median_new_over_old": 0.7072,
+      "median_reduction": 5.38,
+      "p95_reduction": 6.21
+    },
+    "pct_student_undergrad_here": {
+      "changed_rows": 10122,
+      "median_new_over_old": 0.7071,
+      "median_reduction": 31.68,
+      "p95_reduction": 289.95
+    }
+  },
+  "elapsed_s": 511.2
+}

@@ -1,0 +1,1072 @@
+{
+  "schema_version": "2.0",
+  "generated_at_utc": "2026-12-13T08:44:42Z",
+  "code_commit": "bd31ce4cb76d4a67720820fe4d86c0d7e0b32c3a",
+  "moe_policy": "uniform_zero_cell_pruning_on_all_18_multicell_derived_metrics_and_complement_high_school+;38_passthroughs_published",
+  "snapshot": {
+    "db_filename": "us_federal_20261213_r2.db",
+    "db_size_bytes": 868847616,
+    "db_sha256": "5a011f92da374906f22e1122aec6336f98070dff49ddf5113897d9f725c3c616",
+    "gzip_filename": "us_federal_20261213_r2.db.gz",
+    "gzip_size_bytes": 290323388,
+    "gzip_sha256": "c056d6dbab84d628a3ee5be5482dabd8410c049f1ba211d2e33fa7487f00f1f1",
+    "public_download_url": "https://kripon.com/us/api/snapshot/v2026.12.13-r2/us_federal_20261213_r2.db.gz",
+    "public_manifest_url": "https://kripon.com/us/api/snapshot/v2026.12.13-r2/federal_manifest.json",
+    "excluded_tables": [
+      "zip_data",
+      "zip_percentiles",
+      "scraped_columns",
+      "scraper_state"
+    ],
+    "table_count": 101,
+    "version": "v2026.12.13-r2"
+  },
+  "sample_fixture": {
+    "file": "sample_us_data.db",
+    "size_bytes": 2682880,
+    "sha256": "d46057ee2d49171bec8e3068093e6cfc6f748105925790044bc659ae992a5539",
+    "table_count": 101,
+    "zip_union_count": 11,
+    "zip_union_keys": [
+      "00501",
+      "00601",
+      "00604",
+      "00936",
+      "01001",
+      "01002",
+      "01003",
+      "01005",
+      "03579",
+      "15213",
+      "90210"
+    ],
+    "acs_2024_zcta_rows": 8,
+    "place_union_count": 3,
+    "place_union_keys": [
+      "0205200",
+      "3350260",
+      "4261000"
+    ],
+    "acs_2024_place_rows": 2,
+    "state_keys": [
+      "02",
+      "06",
+      "23",
+      "25",
+      "33",
+      "36",
+      "42",
+      "72"
+    ],
+    "county_keys": [
+      "02020",
+      "06037",
+      "25013",
+      "33011",
+      "42003",
+      "72001"
+    ]
+  },
+  "tables": {
+    "acs5_2011": {
+      "rows": 33120,
+      "cols": 129,
+      "sha256": "a8f734c106c286749fae7837f886a07daad69f4a7a546af2d237953271aba546",
+      "dataset": "acs5",
+      "year": 2011,
+      "geo": "zcta",
+      "source_url": "https://api.census.gov/data/2011/acs/acs5",
+      "imported_at": "2026-11-29T16:09:13.732767+00:00"
+    },
+    "acs5_2012": {
+      "rows": 33120,
+      "cols": 129,
+      "sha256": "36efefb2f79d70e3becac73b592ddf9fa5c5f43b97dafd404abcdc6bfb3366bb",
+      "dataset": "acs5",
+      "year": 2012,
+      "geo": "zcta",
+      "source_url": "https://api.census.gov/data/2012/acs/acs5",
+      "imported_at": "2026-11-29T16:10:32.713516+00:00"
+    },
+    "acs5_2013": {
+      "rows": 33120,
+      "cols": 129,
+      "sha256": "1f1748e6414ac2d7c1ecf87799423b2f666af77541660412a1f42bd756b441e3",
+      "dataset": "acs5",
+      "year": 2013,
+      "geo": "zcta",
+      "source_url": "https://api.census.gov/data/2013/acs/acs5",
+      "imported_at": "2026-11-29T16:11:51.733610+00:00"
+    },
+    "acs5_2014": {
+      "rows": 33120,
+      "cols": 129,
+      "sha256": "8985b2b906fc373b2e08c409089f40d88fb0418410671d515099c9daaa675995",
+      "dataset": "acs5",
+      "year": 2014,
+      "geo": "zcta",
+      "source_url": "https://api.census.gov/data/2014/acs/acs5",
+      "imported_at": "2026-11-29T16:13:10.807670+00:00"
+    },
+    "acs5_2015": {
+      "rows": 33120,
+      "cols": 129,
+      "sha256": "24064d3186c2893eb960425e04ab236bf75a055cda35eb8c15796bbb87c2bef0",
+      "dataset": "acs5",
+      "year": 2015,
+      "geo": "zcta",
+      "source_url": "https://api.census.gov/data/2015/acs/acs5",
+      "imported_at": "2026-11-29T16:14:38.949515+00:00"
+    },
+    "acs5_2016": {
+      "rows": 33120,
+      "cols": 129,
+      "sha256": "6a237e4e324c0eb96f3457d4e6c5cf7c05cbbefff5c84e13ebf7f8ecfbbe21a7",
+      "dataset": "acs5",
+      "year": 2016,
+      "geo": "zcta",
+      "source_url": "https://api.census.gov/data/2016/acs/acs5",
+      "imported_at": "2026-11-29T16:16:04.477705+00:00"
+    },
+    "acs5_2017": {
+      "rows": 33120,
+      "cols": 129,
+      "sha256": "236d2af23b6d1e4a64678424cfb73a4dfec5b76ac26bed423d68531b47509a9d",
+      "dataset": "acs5",
+      "year": 2017,
+      "geo": "zcta",
+      "source_url": "https://api.census.gov/data/2017/acs/acs5",
+      "imported_at": "2026-11-29T16:17:30.596834+00:00"
+    },
+    "acs5_2018": {
+      "rows": 33120,
+      "cols": 129,
+      "sha256": "ca2f9a5f75fe376321542ad707d41988d0a567e4173ffbf4c5f37f7e2bd994ac",
+      "dataset": "acs5",
+      "year": 2018,
+      "geo": "zcta",
+      "source_url": "https://api.census.gov/data/2018/acs/acs5",
+      "imported_at": "2026-11-29T16:18:59.226446+00:00"
+    },
+    "acs5_2019": {
+      "rows": 33120,
+      "cols": 129,
+      "sha256": "6c0ffea9cff78bcc49c7571a61ae607354c9a82a9462c20896dbefc0cbf3d270",
+      "dataset": "acs5",
+      "year": 2019,
+      "geo": "zcta",
+      "source_url": "https://api.census.gov/data/2019/acs/acs5",
+      "imported_at": "2026-11-29T16:20:28.955977+00:00"
+    },
+    "acs5_2020": {
+      "rows": 33120,
+      "cols": 129,
+      "sha256": "f64406782f7db23afbd0e90616c3762970805b7527a1b0979339dc5609626b3b",
+      "dataset": "acs5",
+      "year": 2020,
+      "geo": "zcta",
+      "source_url": "https://api.census.gov/data/2020/acs/acs5",
+      "imported_at": "2026-11-29T16:21:55.710382+00:00"
+    },
+    "acs5_2021": {
+      "rows": 33774,
+      "cols": 129,
+      "sha256": "062b60db61edaf5bd40dfad06c6efd71ed9d583512bc49ccd3ed7751f64c2c1b",
+      "dataset": "acs5",
+      "year": 2021,
+      "geo": "zcta",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/5YRData/acsdt5y2021-<table>.dat",
+      "imported_at": "2026-11-29T02:30:51.024219+00:00"
+    },
+    "acs5_2022": {
+      "rows": 33774,
+      "cols": 129,
+      "sha256": "3ae431b0fc1705ad4a65819f54745e442eac3f4712de1663a7f361bbe9e5a585",
+      "dataset": "acs5",
+      "year": 2022,
+      "geo": "zcta",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2022/table-based-SF/data/5YRData/acsdt5y2022-<table>.dat",
+      "imported_at": "2026-11-29T02:31:43.032196+00:00"
+    },
+    "acs5_2023": {
+      "rows": 33772,
+      "cols": 129,
+      "sha256": "ada0ffb6df956c05f2b2775f2c47a6770117723977c38794ede7df1e50827dfa",
+      "dataset": "acs5",
+      "year": 2023,
+      "geo": "zcta",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-<table>.dat",
+      "imported_at": "2026-11-29T02:32:34.183934+00:00"
+    },
+    "acs5_2024": {
+      "rows": 33772,
+      "cols": 129,
+      "sha256": "ca51a1eff3a6275600cb432892b664e770b8065ccdd050ce1d63ff32a56b28c3",
+      "dataset": "acs5",
+      "year": 2024,
+      "geo": "zcta",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-<table>.dat",
+      "imported_at": "2026-11-29T02:33:24.884589+00:00"
+    },
+    "acs5_county_2011": {
+      "rows": 3221,
+      "cols": 130,
+      "sha256": "028d36f1da50b9ac7ced4e4fdc58934091bc32b4be222739e25bef0da27fd0f0",
+      "dataset": "acs5",
+      "year": 2011,
+      "geo": "county",
+      "source_url": "https://api.census.gov/data/2011/acs/acs5",
+      "imported_at": "2026-11-29T16:09:13.917386+00:00"
+    },
+    "acs5_county_2012": {
+      "rows": 3221,
+      "cols": 130,
+      "sha256": "ed564c1f8460542290abdfd2daaabb0f0c774909852629d91406d097dbfedbf4",
+      "dataset": "acs5",
+      "year": 2012,
+      "geo": "county",
+      "source_url": "https://api.census.gov/data/2012/acs/acs5",
+      "imported_at": "2026-11-29T16:10:32.893369+00:00"
+    },
+    "acs5_county_2013": {
+      "rows": 3221,
+      "cols": 130,
+      "sha256": "58d826ea6afb8cc353a702f82233a84eb4e21f583d68d5240bfc36110eb31676",
+      "dataset": "acs5",
+      "year": 2013,
+      "geo": "county",
+      "source_url": "https://api.census.gov/data/2013/acs/acs5",
+      "imported_at": "2026-11-29T16:11:51.902768+00:00"
+    },
+    "acs5_county_2014": {
+      "rows": 3220,
+      "cols": 130,
+      "sha256": "0fd870b80f2a9bb598b93e15995bd18147bcfe28059057dca656eb749392019a",
+      "dataset": "acs5",
+      "year": 2014,
+      "geo": "county",
+      "source_url": "https://api.census.gov/data/2014/acs/acs5",
+      "imported_at": "2026-11-29T16:13:10.985072+00:00"
+    },
+    "acs5_county_2015": {
+      "rows": 3220,
+      "cols": 130,
+      "sha256": "42ce5203acffa0caf4bd728145b2bbaefc0d8d9805910a1f811c9e3d3857c328",
+      "dataset": "acs5",
+      "year": 2015,
+      "geo": "county",
+      "source_url": "https://api.census.gov/data/2015/acs/acs5",
+      "imported_at": "2026-11-29T16:14:39.131916+00:00"
+    },
+    "acs5_county_2016": {
+      "rows": 3220,
+      "cols": 130,
+      "sha256": "e45ba0801f23029301419f088c6f1fde3e735a9284647d35d9ac99904e4b6752",
+      "dataset": "acs5",
+      "year": 2016,
+      "geo": "county",
+      "source_url": "https://api.census.gov/data/2016/acs/acs5",
+      "imported_at": "2026-11-29T16:16:04.657250+00:00"
+    },
+    "acs5_county_2017": {
+      "rows": 3220,
+      "cols": 130,
+      "sha256": "656761947585535f7be474c00f032ea6f717ffccbd646589451f0a0bbc18f8c5",
+      "dataset": "acs5",
+      "year": 2017,
+      "geo": "county",
+      "source_url": "https://api.census.gov/data/2017/acs/acs5",
+      "imported_at": "2026-11-29T16:17:30.786172+00:00"
+    },
+    "acs5_county_2018": {
+      "rows": 3220,
+      "cols": 130,
+      "sha256": "ff679726af1e85a92c4fbc27e9e96a1d6c4cb1a1d76d481ca83fc4f47e55bf08",
+      "dataset": "acs5",
+      "year": 2018,
+      "geo": "county",
+      "source_url": "https://api.census.gov/data/2018/acs/acs5",
+      "imported_at": "2026-11-29T16:18:59.404754+00:00"
+    },
+    "acs5_county_2019": {
+      "rows": 3220,
+      "cols": 130,
+      "sha256": "7796478cc26e78f7d8326e688346de790f8fa0622917dc838f4e7953e7169a74",
+      "dataset": "acs5",
+      "year": 2019,
+      "geo": "county",
+      "source_url": "https://api.census.gov/data/2019/acs/acs5",
+      "imported_at": "2026-11-29T16:20:29.140091+00:00"
+    },
+    "acs5_county_2020": {
+      "rows": 3221,
+      "cols": 130,
+      "sha256": "8acc495a6a7c0d62a92579da3fdfc84bc7ae6b24de1781efb7212aad2c2cf86e",
+      "dataset": "acs5",
+      "year": 2020,
+      "geo": "county",
+      "source_url": "https://api.census.gov/data/2020/acs/acs5",
+      "imported_at": "2026-11-29T16:21:55.883688+00:00"
+    },
+    "acs5_county_2021": {
+      "rows": 3221,
+      "cols": 130,
+      "sha256": "c0df6afa098ff90405f6097a067a0d73b7f2aa85016771ed90acb2612c08e327",
+      "dataset": "acs5",
+      "year": 2021,
+      "geo": "county",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/5YRData/acsdt5y2021-<table>.dat",
+      "imported_at": "2026-11-29T02:30:51.173853+00:00"
+    },
+    "acs5_county_2022": {
+      "rows": 3222,
+      "cols": 130,
+      "sha256": "4a3aa384eb8529af1734a5c7a7e6d7f39818f36a3c1713cd87847abd698ac86b",
+      "dataset": "acs5",
+      "year": 2022,
+      "geo": "county",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2022/table-based-SF/data/5YRData/acsdt5y2022-<table>.dat",
+      "imported_at": "2026-11-29T02:31:43.181334+00:00"
+    },
+    "acs5_county_2023": {
+      "rows": 3222,
+      "cols": 130,
+      "sha256": "5fd36a9ca8c4dbec766b81d4ba8cec8c172c8589d38e0d70fe7a4cb3892f77da",
+      "dataset": "acs5",
+      "year": 2023,
+      "geo": "county",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-<table>.dat",
+      "imported_at": "2026-11-29T02:32:34.328571+00:00"
+    },
+    "acs5_county_2024": {
+      "rows": 3222,
+      "cols": 130,
+      "sha256": "6194a20cf2c1e5114d891544f4297911964a5dbceb0971d73f9cf6b17ef8d8a6",
+      "dataset": "acs5",
+      "year": 2024,
+      "geo": "county",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-<table>.dat",
+      "imported_at": "2026-11-29T02:33:25.029294+00:00"
+    },
+    "acs5_place_2011": {
+      "rows": 29517,
+      "cols": 130,
+      "sha256": "bbef44505afe728815f12e2295ed15eb41739cc512107ca0faeb064cdfe77ba4",
+      "dataset": "acs5",
+      "year": 2011,
+      "geo": "place",
+      "source_url": "https://api.census.gov/data/2011/acs/acs5",
+      "imported_at": "2026-12-11T00:14:35.142895+00:00"
+    },
+    "acs5_place_2012": {
+      "rows": 29509,
+      "cols": 130,
+      "sha256": "9a006373976776adc3ec7b57817179b7b97164552d0e35f89728cb78534f3825",
+      "dataset": "acs5",
+      "year": 2012,
+      "geo": "place",
+      "source_url": "https://api.census.gov/data/2012/acs/acs5",
+      "imported_at": "2026-12-11T00:15:39.642271+00:00"
+    },
+    "acs5_place_2013": {
+      "rows": 29509,
+      "cols": 130,
+      "sha256": "a0a2222356b9cc80aca57b3ffc5cdc640ac86245ae91ca453026dd15b29a82fd",
+      "dataset": "acs5",
+      "year": 2013,
+      "geo": "place",
+      "source_url": "https://api.census.gov/data/2013/acs/acs5",
+      "imported_at": "2026-12-11T00:16:51.204751+00:00"
+    },
+    "acs5_place_2014": {
+      "rows": 29549,
+      "cols": 130,
+      "sha256": "de77480300240f370d76fb3b9d68b46a8e147e1bb7301828c2866de0570fc425",
+      "dataset": "acs5",
+      "year": 2014,
+      "geo": "place",
+      "source_url": "https://api.census.gov/data/2014/acs/acs5",
+      "imported_at": "2026-12-11T00:17:52.958604+00:00"
+    },
+    "acs5_place_2015": {
+      "rows": 29574,
+      "cols": 130,
+      "sha256": "913855df0da1be6f18a461d224adf709892b61cacdf9665d23d8ed0e762cd7f2",
+      "dataset": "acs5",
+      "year": 2015,
+      "geo": "place",
+      "source_url": "https://api.census.gov/data/2015/acs/acs5",
+      "imported_at": "2026-12-11T00:18:59.859631+00:00"
+    },
+    "acs5_place_2016": {
+      "rows": 29574,
+      "cols": 130,
+      "sha256": "e1c777a941c242ed31d9791125d0a39a3b2a0700b1825fc389b5547f3ba83643",
+      "dataset": "acs5",
+      "year": 2016,
+      "geo": "place",
+      "source_url": "https://api.census.gov/data/2016/acs/acs5",
+      "imported_at": "2026-12-11T00:20:07.931428+00:00"
+    },
+    "acs5_place_2017": {
+      "rows": 29576,
+      "cols": 130,
+      "sha256": "2985f49ff3bc2af00b1e74e92133252a330087cbde52a2c70327bb673b7f8475",
+      "dataset": "acs5",
+      "year": 2017,
+      "geo": "place",
+      "source_url": "https://api.census.gov/data/2017/acs/acs5",
+      "imported_at": "2026-12-11T00:21:18.426491+00:00"
+    },
+    "acs5_place_2018": {
+      "rows": 29573,
+      "cols": 130,
+      "sha256": "6af33a9dde069aafffce00a0eae077bcfeac89edaa6b1866e14f94b11bad61dd",
+      "dataset": "acs5",
+      "year": 2018,
+      "geo": "place",
+      "source_url": "https://api.census.gov/data/2018/acs/acs5",
+      "imported_at": "2026-12-11T00:22:29.139920+00:00"
+    },
+    "acs5_place_2019": {
+      "rows": 29573,
+      "cols": 130,
+      "sha256": "d9aab240d5adaaf602b27ae0a56f7e1b6fa4ee9bed4e3cf1f0d94d7f24751165",
+      "dataset": "acs5",
+      "year": 2019,
+      "geo": "place",
+      "source_url": "https://api.census.gov/data/2019/acs/acs5",
+      "imported_at": "2026-12-11T00:23:39.940602+00:00"
+    },
+    "acs5_place_2020": {
+      "rows": 31908,
+      "cols": 130,
+      "sha256": "04774a5eed0af4f6f9f16af1ea4876b15cb5fed0f0da38d513a718f575472888",
+      "dataset": "acs5",
+      "year": 2020,
+      "geo": "place",
+      "source_url": "https://api.census.gov/data/2020/acs/acs5",
+      "imported_at": "2026-12-11T00:24:52.395719+00:00"
+    },
+    "acs5_place_2021": {
+      "rows": 31908,
+      "cols": 130,
+      "sha256": "8d25cc5a66e108f470c4f845173f59b8d3e00aba98d924d76058615be88733d1",
+      "dataset": "acs5",
+      "year": 2021,
+      "geo": "place",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/5YRData/acsdt5y2021-<table>.dat",
+      "imported_at": "2026-12-11T00:25:41.415506+00:00"
+    },
+    "acs5_place_2022": {
+      "rows": 32186,
+      "cols": 130,
+      "sha256": "7c9305624dc930f1dcc8d78069eecfd443f99446e0a5d924a9822b72ad19252c",
+      "dataset": "acs5",
+      "year": 2022,
+      "geo": "place",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2022/table-based-SF/data/5YRData/acsdt5y2022-<table>.dat",
+      "imported_at": "2026-12-11T00:26:30.120886+00:00"
+    },
+    "acs5_place_2023": {
+      "rows": 32325,
+      "cols": 130,
+      "sha256": "078e7adf901a3890625eb23bb651ddea99df837f1b72b6cc5e3f36359a6eb906",
+      "dataset": "acs5",
+      "year": 2023,
+      "geo": "place",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-<table>.dat",
+      "imported_at": "2026-12-11T00:27:13.414213+00:00"
+    },
+    "acs5_place_2024": {
+      "rows": 32330,
+      "cols": 130,
+      "sha256": "6f415c8a518dab4e5211c91d4e524b3035ae6c168a4c74e09617fb6236e4ef6c",
+      "dataset": "acs5",
+      "year": 2024,
+      "geo": "place",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-<table>.dat",
+      "imported_at": "2026-12-11T00:27:58.950333+00:00"
+    },
+    "acs5_state_2011": {
+      "rows": 52,
+      "cols": 146,
+      "sha256": "43b2d680a7b04f32643498143d5cb92dd6512fd5bd63bad416b24b1d55e035b0",
+      "dataset": "acs5",
+      "year": 2011,
+      "geo": "state",
+      "source_url": "https://api.census.gov/data/2011/acs/acs5",
+      "imported_at": "2026-11-29T16:09:13.996966+00:00"
+    },
+    "acs5_state_2012": {
+      "rows": 52,
+      "cols": 146,
+      "sha256": "d83ee5eef584288dbaa87b9e73c0a7ca83bd184df4a5f8ac41a683be6d575e76",
+      "dataset": "acs5",
+      "year": 2012,
+      "geo": "state",
+      "source_url": "https://api.census.gov/data/2012/acs/acs5",
+      "imported_at": "2026-11-29T16:10:32.966088+00:00"
+    },
+    "acs5_state_2013": {
+      "rows": 52,
+      "cols": 146,
+      "sha256": "89b1cbba42e2915e14f62e4f98362439bd2501bc5f6f783988153614a2ce7ef4",
+      "dataset": "acs5",
+      "year": 2013,
+      "geo": "state",
+      "source_url": "https://api.census.gov/data/2013/acs/acs5",
+      "imported_at": "2026-11-29T16:11:51.983940+00:00"
+    },
+    "acs5_state_2014": {
+      "rows": 52,
+      "cols": 146,
+      "sha256": "c89c0a86ecc40ab306ee559c0827935007004b948f4de2c17ec7f42fa407292b",
+      "dataset": "acs5",
+      "year": 2014,
+      "geo": "state",
+      "source_url": "https://api.census.gov/data/2014/acs/acs5",
+      "imported_at": "2026-11-29T16:13:11.058401+00:00"
+    },
+    "acs5_state_2015": {
+      "rows": 52,
+      "cols": 146,
+      "sha256": "08fafa9539ab2df18b2bae244418cf3bbde52ab4fe82f9242b5cc42141f6194f",
+      "dataset": "acs5",
+      "year": 2015,
+      "geo": "state",
+      "source_url": "https://api.census.gov/data/2015/acs/acs5",
+      "imported_at": "2026-11-29T16:14:39.216013+00:00"
+    },
+    "acs5_state_2016": {
+      "rows": 52,
+      "cols": 146,
+      "sha256": "83600bd408ec87ad250bb566c682569313c5d8575e689f836c7a97f8241753e4",
+      "dataset": "acs5",
+      "year": 2016,
+      "geo": "state",
+      "source_url": "https://api.census.gov/data/2016/acs/acs5",
+      "imported_at": "2026-11-29T16:16:04.735403+00:00"
+    },
+    "acs5_state_2017": {
+      "rows": 52,
+      "cols": 146,
+      "sha256": "7088059c739d9296aaca3de112088853ca251174aaf23eb8edfd8f98aa703d08",
+      "dataset": "acs5",
+      "year": 2017,
+      "geo": "state",
+      "source_url": "https://api.census.gov/data/2017/acs/acs5",
+      "imported_at": "2026-11-29T16:17:30.869188+00:00"
+    },
+    "acs5_state_2018": {
+      "rows": 52,
+      "cols": 146,
+      "sha256": "18e87b26817445ee0b19aaa9ecb3ba6af85538d6825c6aff7468296a6287fc34",
+      "dataset": "acs5",
+      "year": 2018,
+      "geo": "state",
+      "source_url": "https://api.census.gov/data/2018/acs/acs5",
+      "imported_at": "2026-11-29T16:18:59.482802+00:00"
+    },
+    "acs5_state_2019": {
+      "rows": 52,
+      "cols": 146,
+      "sha256": "d5db08130561fdac5a58b726b82c32aa930c03d36956ce6cd381f9f9fa53bc41",
+      "dataset": "acs5",
+      "year": 2019,
+      "geo": "state",
+      "source_url": "https://api.census.gov/data/2019/acs/acs5",
+      "imported_at": "2026-11-29T16:20:29.227563+00:00"
+    },
+    "acs5_state_2020": {
+      "rows": 52,
+      "cols": 146,
+      "sha256": "4e7bc5ff7a6627513ab31230fd0fc7d5b78234354213d41f47b0fb735a8432ac",
+      "dataset": "acs5",
+      "year": 2020,
+      "geo": "state",
+      "source_url": "https://api.census.gov/data/2020/acs/acs5",
+      "imported_at": "2026-11-29T16:21:55.965995+00:00"
+    },
+    "acs5_state_2021": {
+      "rows": 52,
+      "cols": 146,
+      "sha256": "115ea00b12f9939febb9ad2a21501ef996051d3ec94770a3c25813580aff7da6",
+      "dataset": "acs5",
+      "year": 2021,
+      "geo": "state",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/5YRData/acsdt5y2021-<table>.dat",
+      "imported_at": "2026-11-29T02:30:51.237859+00:00"
+    },
+    "acs5_state_2022": {
+      "rows": 52,
+      "cols": 146,
+      "sha256": "58c00d25f89276a7391677c2902ffb932e1fd8cd0707eb28389b2477b98e9ac3",
+      "dataset": "acs5",
+      "year": 2022,
+      "geo": "state",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2022/table-based-SF/data/5YRData/acsdt5y2022-<table>.dat",
+      "imported_at": "2026-11-29T02:31:43.257360+00:00"
+    },
+    "acs5_state_2023": {
+      "rows": 52,
+      "cols": 146,
+      "sha256": "34875b5a462d6942a875f4372a316770477248cf6a7aa005998eadba58502acf",
+      "dataset": "acs5",
+      "year": 2023,
+      "geo": "state",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-<table>.dat",
+      "imported_at": "2026-11-29T02:32:34.390832+00:00"
+    },
+    "acs5_state_2024": {
+      "rows": 52,
+      "cols": 146,
+      "sha256": "1cf97d0ba98006425b72987ad255d9716077413edd0628c7e49bdda732212bb2",
+      "dataset": "acs5",
+      "year": 2024,
+      "geo": "state",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-<table>.dat",
+      "imported_at": "2026-11-29T02:33:25.092071+00:00"
+    },
+    "census_geo_2000": {
+      "rows": 32038,
+      "cols": 10,
+      "sha256": "aeeca773a1434c1478f6272fe0d060810fadfaa375ff30c88e2dbf14c5d73fda",
+      "dataset": "census_geo",
+      "year": 2000,
+      "geo": "zcta",
+      "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/zcta5.zip",
+      "imported_at": "2026-11-29T00:55:02.813528+00:00"
+    },
+    "census_geo_2010": {
+      "rows": 33120,
+      "cols": 10,
+      "sha256": "8863fb9c30e5f132e935fd051c0739083fe0925a7fe4e182f1d6825339e06e69",
+      "dataset": "census_geo",
+      "year": 2010,
+      "geo": "zcta",
+      "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/Gaz_zcta_national.zip",
+      "imported_at": "2026-11-29T00:55:04.076281+00:00"
+    },
+    "census_geo_2020": {
+      "rows": 33791,
+      "cols": 10,
+      "sha256": "ee9a9135ea4a283ee3bbb6565d5e67ca5a4264c8887601e0db64b7a5ac54fd7b",
+      "dataset": "census_geo",
+      "year": 2020,
+      "geo": "zcta",
+      "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_zcta_national.zip",
+      "imported_at": "2026-11-29T02:29:55.768049+00:00"
+    },
+    "census_shapes_county_2024": {
+      "rows": 3222,
+      "cols": 8,
+      "sha256": "9fc72418fe738a624e59fc7044351f8ba1608b5e390c2d3bb426a01f1ae9f20d",
+      "dataset": "census_shapes",
+      "year": 2024,
+      "geo": "county",
+      "source_url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_5m.zip",
+      "imported_at": "2026-11-29T02:30:00.036480+00:00"
+    },
+    "census_shapes_place_2024": {
+      "rows": 32333,
+      "cols": 10,
+      "sha256": "f911c7586bb9a980c061c3c78986590c992c883c92dc3f361e2cb1eaf166da2d",
+      "dataset": "census_shapes",
+      "year": 2024,
+      "geo": "place",
+      "source_url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_place_500k.zip",
+      "imported_at": "2026-12-11T00:13:24.686776+00:00"
+    },
+    "census_shapes_state_2024": {
+      "rows": 52,
+      "cols": 8,
+      "sha256": "1125736382e6febf13545197d89ec64988fcd36d9330e0405bc10b96237f9d25",
+      "dataset": "census_shapes",
+      "year": 2024,
+      "geo": "state",
+      "source_url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_5m.zip",
+      "imported_at": "2026-11-29T02:29:59.884602+00:00"
+    },
+    "census_shapes_zcta_2020": {
+      "rows": 33791,
+      "cols": 8,
+      "sha256": "8fe7fbc52dc6f21ecc877e16d64a52ee744e6f5db87744e8a6c691898240344a",
+      "dataset": "census_shapes",
+      "year": 2020,
+      "geo": "zcta",
+      "source_url": "https://www2.census.gov/geo/tiger/GENZ2020/shp/cb_2020_us_zcta520_500k.zip",
+      "imported_at": "2026-11-29T19:45:35.266261+00:00"
+    },
+    "irs_soi_2004": {
+      "rows": 38563,
+      "cols": 10,
+      "sha256": "7eedbffa5b3a93ff22202707b43c128de2b8beadb6d5abda23d9d373588f4dbf",
+      "dataset": "irs_soi",
+      "year": 2004,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/2004zipcode.zip",
+      "imported_at": "2026-11-29T00:58:53.933353+00:00"
+    },
+    "irs_soi_2005": {
+      "rows": 38499,
+      "cols": 10,
+      "sha256": "76890ddaf2e2ae8ac8ee36076d3428d815b73fd54b2a8b8378392d7360e93e6f",
+      "dataset": "irs_soi",
+      "year": 2005,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/2005zipcode.zip",
+      "imported_at": "2026-11-29T00:58:58.476660+00:00"
+    },
+    "irs_soi_2006": {
+      "rows": 38279,
+      "cols": 10,
+      "sha256": "00cfdef622a74e14c7a70df1c5789c1d3f1bbe25ce6d6814f3b3f1d03d6a01ec",
+      "dataset": "irs_soi",
+      "year": 2006,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/2006zipcode.zip",
+      "imported_at": "2026-11-29T00:59:03.183141+00:00"
+    },
+    "irs_soi_2007": {
+      "rows": 38543,
+      "cols": 10,
+      "sha256": "7ab2deba0dfad73dc54e521b38c4661d34871aaf2d96ef7dd57b90638ff9092c",
+      "dataset": "irs_soi",
+      "year": 2007,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/2007zipcode.zip",
+      "imported_at": "2026-11-29T00:59:09.293921+00:00"
+    },
+    "irs_soi_2008": {
+      "rows": 28910,
+      "cols": 10,
+      "sha256": "12757529a7c206ba4213414cf9ee17da33b65e7a19e20a5ecd8dc16c4d02548d",
+      "dataset": "irs_soi",
+      "year": 2008,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/2008zipcode.zip",
+      "imported_at": "2026-11-29T00:59:13.245374+00:00"
+    },
+    "irs_soi_2009": {
+      "rows": 27812,
+      "cols": 10,
+      "sha256": "03b39b79aab05e09ce81d954d22332cdb621943be7e7289f79c25bfbf5f4943c",
+      "dataset": "irs_soi",
+      "year": 2009,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/2009zipcode.zip",
+      "imported_at": "2026-11-29T00:59:15.531401+00:00"
+    },
+    "irs_soi_2010": {
+      "rows": 27786,
+      "cols": 10,
+      "sha256": "ede6c3751225d0483261cb26b509412effba6312f10bedb188d8ee48198ecf13",
+      "dataset": "irs_soi",
+      "year": 2010,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/2010zipcode.zip",
+      "imported_at": "2026-11-29T00:59:17.556963+00:00"
+    },
+    "irs_soi_2011": {
+      "rows": 27787,
+      "cols": 10,
+      "sha256": "74440d3c5e68e2df9240ed2f67badddccdd87db72eb0378b1bc66e37582128e5",
+      "dataset": "irs_soi",
+      "year": 2011,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/11zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:21.995901+00:00"
+    },
+    "irs_soi_2012": {
+      "rows": 27718,
+      "cols": 10,
+      "sha256": "3105ac77e024048dd198fc3ec7ca6bc5f3bb739a59206abb7a754342eff40bc9",
+      "dataset": "irs_soi",
+      "year": 2012,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/12zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:23.612095+00:00"
+    },
+    "irs_soi_2013": {
+      "rows": 27688,
+      "cols": 10,
+      "sha256": "bc0de5f622fc3398e4b1dcb1c1a8c4b6928ff3aca1b72aef4a5bb25fad02deaf",
+      "dataset": "irs_soi",
+      "year": 2013,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/13zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:25.773627+00:00"
+    },
+    "irs_soi_2014": {
+      "rows": 27685,
+      "cols": 10,
+      "sha256": "8f2e8d4873e492336a77cc03bf5a729d358a56a358643e99288d8b17e68cb7ac",
+      "dataset": "irs_soi",
+      "year": 2014,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/14zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:31.411617+00:00"
+    },
+    "irs_soi_2015": {
+      "rows": 27681,
+      "cols": 10,
+      "sha256": "2253ceebe78e98d1a8802d2e6d39dcaba84a59d734b71f4e75df1bef62376e17",
+      "dataset": "irs_soi",
+      "year": 2015,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/15zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:36.225275+00:00"
+    },
+    "irs_soi_2016": {
+      "rows": 29872,
+      "cols": 10,
+      "sha256": "b91207af2dd61c5d31521a665c15f11c2e96fe8f9fe9fa06f16b524e799558d2",
+      "dataset": "irs_soi",
+      "year": 2016,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/16zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:38.311342+00:00"
+    },
+    "irs_soi_2017": {
+      "rows": 27658,
+      "cols": 10,
+      "sha256": "9f5a5e598c5f2acdaa0f5a4ef54214d200f84dc448facaa60ae8c67ff1ce09e3",
+      "dataset": "irs_soi",
+      "year": 2017,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/17zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:40.660583+00:00"
+    },
+    "irs_soi_2018": {
+      "rows": 27556,
+      "cols": 10,
+      "sha256": "f1ade2ed6f7e7d18d4705bd0c82bedbcb79e737aa97175d176c84180376b57d0",
+      "dataset": "irs_soi",
+      "year": 2018,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/18zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:42.827511+00:00"
+    },
+    "irs_soi_2019": {
+      "rows": 27593,
+      "cols": 10,
+      "sha256": "9200fdebfeba15acbd0b6230e4849008d521590dec646747575c56debf93c50c",
+      "dataset": "irs_soi",
+      "year": 2019,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/19zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:49.965507+00:00"
+    },
+    "irs_soi_2020": {
+      "rows": 27642,
+      "cols": 10,
+      "sha256": "a03d0525bd0ef20f0ac1388d9407e3eadc98ccd3232d6ff5fb6bde078ac6f0ac",
+      "dataset": "irs_soi",
+      "year": 2020,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/20zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:52.246006+00:00"
+    },
+    "irs_soi_2021": {
+      "rows": 27603,
+      "cols": 10,
+      "sha256": "06d2adf8bbab83184ef9322080b85ca3ea2c06c2c595d66b628fb6917e847c49",
+      "dataset": "irs_soi",
+      "year": 2021,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/21zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:54.459067+00:00"
+    },
+    "irs_soi_2022": {
+      "rows": 27588,
+      "cols": 10,
+      "sha256": "032d638c8cfd2378bf65c3ea6c30b7e45b13af25bbde07c76cb546e6c6504cb5",
+      "dataset": "irs_soi",
+      "year": 2022,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/22zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:56.667665+00:00"
+    },
+    "irs_soi_2023": {
+      "rows": 27689,
+      "cols": 10,
+      "sha256": "aed852ecfb59743229a8d47a3783b5938ca58d5d66c849181474f5a0f9dd3639",
+      "dataset": "irs_soi",
+      "year": 2023,
+      "geo": "zip",
+      "source_url": "https://www.irs.gov/pub/irs-soi/23zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:59.117741+00:00"
+    },
+    "irs_soi_state_2004": {
+      "rows": 51,
+      "cols": 10,
+      "sha256": "c0dc69c65125e8f1ee53979b75a93ddbabc9fdb32a870c99cf88e6f560cf6bc5",
+      "dataset": "irs_soi",
+      "year": 2004,
+      "geo": "state",
+      "source_url": "https://www.irs.gov/pub/irs-soi/2004zipcode.zip",
+      "imported_at": "2026-11-29T00:58:53.989368+00:00"
+    },
+    "irs_soi_state_2009": {
+      "rows": 51,
+      "cols": 10,
+      "sha256": "0e156d4979f381b304c9849e4995ee2d454b78fee9a1778128aded9ca1df205e",
+      "dataset": "irs_soi",
+      "year": 2009,
+      "geo": "state",
+      "source_url": "https://www.irs.gov/pub/irs-soi/2009zipcode.zip",
+      "imported_at": "2026-11-29T00:59:15.584868+00:00"
+    },
+    "irs_soi_state_2010": {
+      "rows": 51,
+      "cols": 10,
+      "sha256": "ce6b8be65814a9a234a509f699faa0c0e3e86553eef49b6913a5bf74b2f98eb0",
+      "dataset": "irs_soi",
+      "year": 2010,
+      "geo": "state",
+      "source_url": "https://www.irs.gov/pub/irs-soi/2010zipcode.zip",
+      "imported_at": "2026-11-29T00:59:17.615196+00:00"
+    },
+    "irs_soi_state_2011": {
+      "rows": 51,
+      "cols": 10,
+      "sha256": "a5009e55114bf189e2bb750ca9dc88e07803249c19b6b4919b56b36a2356c6ee",
+      "dataset": "irs_soi",
+      "year": 2011,
+      "geo": "state",
+      "source_url": "https://www.irs.gov/pub/irs-soi/11zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:22.055790+00:00"
+    },
+    "irs_soi_state_2012": {
+      "rows": 51,
+      "cols": 10,
+      "sha256": "94f0700f52cc14baa37eb9fbc3e4a1335bb84cc192f74a54db700c03542ae3a5",
+      "dataset": "irs_soi",
+      "year": 2012,
+      "geo": "state",
+      "source_url": "https://www.irs.gov/pub/irs-soi/12zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:23.670939+00:00"
+    },
+    "irs_soi_state_2013": {
+      "rows": 51,
+      "cols": 10,
+      "sha256": "ac59c14f21767e7ab3ee00baac5b68a834309eb109a6e82cbcfb6d18a66db427",
+      "dataset": "irs_soi",
+      "year": 2013,
+      "geo": "state",
+      "source_url": "https://www.irs.gov/pub/irs-soi/13zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:25.835098+00:00"
+    },
+    "irs_soi_state_2014": {
+      "rows": 51,
+      "cols": 10,
+      "sha256": "d24569dc007b74dcdfc8455ac862655e352ef1a257ce0a3e5d8c7298fe405425",
+      "dataset": "irs_soi",
+      "year": 2014,
+      "geo": "state",
+      "source_url": "https://www.irs.gov/pub/irs-soi/14zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:31.467869+00:00"
+    },
+    "irs_soi_state_2015": {
+      "rows": 51,
+      "cols": 10,
+      "sha256": "8a9e1be9b25728d8b9040c7b7673e0d6ca0fbfa07cefec04fa1af9df7f033964",
+      "dataset": "irs_soi",
+      "year": 2015,
+      "geo": "state",
+      "source_url": "https://www.irs.gov/pub/irs-soi/15zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:36.291187+00:00"
+    },
+    "irs_soi_state_2016": {
+      "rows": 51,
+      "cols": 10,
+      "sha256": "0018c24dea2bbf2aceac1a0b2d2b738d0b130826ab53d3d8083ea440dc5084ed",
+      "dataset": "irs_soi",
+      "year": 2016,
+      "geo": "state",
+      "source_url": "https://www.irs.gov/pub/irs-soi/16zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:38.368607+00:00"
+    },
+    "irs_soi_state_2017": {
+      "rows": 51,
+      "cols": 10,
+      "sha256": "066afec93f71a58dbd0902c3e30ab45605d489234cf2472d83c9715c09534d3a",
+      "dataset": "irs_soi",
+      "year": 2017,
+      "geo": "state",
+      "source_url": "https://www.irs.gov/pub/irs-soi/17zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:40.721856+00:00"
+    },
+    "irs_soi_state_2018": {
+      "rows": 51,
+      "cols": 10,
+      "sha256": "623a218ca7150f1da286d13531e36b876b345bf3aa3a7cbebd79498a603464e8",
+      "dataset": "irs_soi",
+      "year": 2018,
+      "geo": "state",
+      "source_url": "https://www.irs.gov/pub/irs-soi/18zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:42.895133+00:00"
+    },
+    "irs_soi_state_2019": {
+      "rows": 51,
+      "cols": 10,
+      "sha256": "2ef525fb0fb65b556dd5fb3ab722ee219da54f6a1bf085d5671ff038d525432b",
+      "dataset": "irs_soi",
+      "year": 2019,
+      "geo": "state",
+      "source_url": "https://www.irs.gov/pub/irs-soi/19zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:50.023693+00:00"
+    },
+    "irs_soi_state_2020": {
+      "rows": 51,
+      "cols": 10,
+      "sha256": "965b6019ea3b8a2bbde0799c505c7dc40995bf171446ec54a94d4e6f230e7084",
+      "dataset": "irs_soi",
+      "year": 2020,
+      "geo": "state",
+      "source_url": "https://www.irs.gov/pub/irs-soi/20zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:52.300803+00:00"
+    },
+    "irs_soi_state_2021": {
+      "rows": 51,
+      "cols": 10,
+      "sha256": "a97e0b3cb78953f0c6274c8fbc0b9e0618c8d265c12de81d4875e766d4d2bcba",
+      "dataset": "irs_soi",
+      "year": 2021,
+      "geo": "state",
+      "source_url": "https://www.irs.gov/pub/irs-soi/21zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:54.519074+00:00"
+    },
+    "irs_soi_state_2022": {
+      "rows": 51,
+      "cols": 10,
+      "sha256": "d71b2efa07d434794e0de030752dfc29e32a141cbd81772e85be75110d50090c",
+      "dataset": "irs_soi",
+      "year": 2022,
+      "geo": "state",
+      "source_url": "https://www.irs.gov/pub/irs-soi/22zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:56.728153+00:00"
+    },
+    "irs_soi_state_2023": {
+      "rows": 51,
+      "cols": 10,
+      "sha256": "79211656aa2d8cd16d915d96f4afc58b9e30b6186ffbeead367ee316a201712d",
+      "dataset": "irs_soi",
+      "year": 2023,
+      "geo": "state",
+      "source_url": "https://www.irs.gov/pub/irs-soi/23zpallnoagi.csv",
+      "imported_at": "2026-11-29T00:59:59.176966+00:00"
+    },
+    "source_columns": {
+      "rows": 7914,
+      "cols": 3,
+      "sha256": "f9f25b1671603a0d72dfb2837ef4741ab30c63539507df1214518de633d463ea"
+    },
+    "source_imports": {
+      "rows": 99,
+      "cols": 7,
+      "sha256": "8aa723b519a1e76b7785b9dea8b1cd325b1682a72893d38b9379e3ad5b73f6be"
+    }
+  }
+}

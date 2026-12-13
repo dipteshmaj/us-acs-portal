@@ -1,0 +1,516 @@
+{
+  "bachelors_post_backfill": {
+    "2024_State": {
+      "n": 52,
+      "med_ratio": 0.967,
+      "p05_ratio": 0.733,
+      "p95_ratio": 1.26,
+      "p95_diff_pp": 0.13,
+      "pct_lt_0_8": 17.31,
+      "pct_gt_1_25": 5.77,
+      "pct_outside": 23.08
+    },
+    "2024_County": {
+      "n": 3222,
+      "med_ratio": 1.029,
+      "p05_ratio": 0.904,
+      "p95_ratio": 1.223,
+      "p95_diff_pp": 0.54,
+      "pct_lt_0_8": 0.31,
+      "pct_gt_1_25": 3.57,
+      "pct_outside": 3.88
+    },
+    "2024_Place": {
+      "n": 31797,
+      "med_ratio": 1.019,
+      "p05_ratio": 0.537,
+      "p95_ratio": 2.146,
+      "p95_diff_pp": 18.98,
+      "pct_lt_0_8": 15.33,
+      "pct_gt_1_25": 20.74,
+      "pct_outside": 36.07
+    },
+    "2024_ZCTA": {
+      "n": 33100,
+      "med_ratio": 0.979,
+      "p05_ratio": 0.619,
+      "p95_ratio": 1.543,
+      "p95_diff_pp": 13.41,
+      "pct_lt_0_8": 14.61,
+      "pct_gt_1_25": 11.27,
+      "pct_outside": 25.88
+    }
+  },
+  "benchmarks": {
+    "stream_metro": {
+      "mode": "stream",
+      "range": "15201-15295",
+      "reps": 5,
+      "rows": 50,
+      "mb": 0.52,
+      "ttfr_ms_med": 76.7,
+      "ttfr_ms_all": [
+        419.1,
+        76.7,
+        75.1,
+        76.7,
+        76.1
+      ],
+      "total_s_med": 0.148,
+      "total_s_all": [
+        0.636,
+        0.148,
+        0.146,
+        0.16,
+        0.146
+      ],
+      "peak_rss_mib_med": 105.1,
+      "peak_rss_mib_all": [
+        105.0,
+        105.1,
+        105.1,
+        105.0,
+        105.2
+      ],
+      "idle_rss_mib_med": 91.1,
+      "post_plan_rss_mib_med": 101.4,
+      "sha256": "2aabde9aae39",
+      "cols": null
+    },
+    "stream_ma": {
+      "mode": "stream",
+      "range": "01001-02791",
+      "reps": 5,
+      "rows": 668,
+      "mb": 5.95,
+      "ttfr_ms_med": 75.9,
+      "ttfr_ms_all": [
+        242.3,
+        75.9,
+        76.5,
+        74.0,
+        75.1
+      ],
+      "total_s_med": 1.009,
+      "total_s_all": [
+        1.729,
+        1.017,
+        1.009,
+        1.007,
+        0.997
+      ],
+      "peak_rss_mib_med": 105.0,
+      "peak_rss_mib_all": [
+        104.9,
+        105.0,
+        105.0,
+        105.0,
+        104.9
+      ],
+      "idle_rss_mib_med": 91.0,
+      "post_plan_rss_mib_med": 101.3,
+      "sha256": "730adbce7c3d",
+      "cols": null
+    },
+    "stream_ca": {
+      "mode": "stream",
+      "range": "90001-96162",
+      "reps": 5,
+      "rows": 2454,
+      "mb": 19.93,
+      "ttfr_ms_med": 76.6,
+      "ttfr_ms_all": [
+        262.0,
+        84.7,
+        76.2,
+        76.6,
+        75.9
+      ],
+      "total_s_med": 3.235,
+      "total_s_all": [
+        4.191,
+        3.243,
+        3.235,
+        3.228,
+        3.234
+      ],
+      "peak_rss_mib_med": 105.2,
+      "peak_rss_mib_all": [
+        105.2,
+        105.0,
+        105.2,
+        105.3,
+        105.3
+      ],
+      "idle_rss_mib_med": 91.0,
+      "post_plan_rss_mib_med": 101.4,
+      "sha256": "e13e87eca63e",
+      "cols": null
+    },
+    "stream_national": {
+      "mode": "stream",
+      "range": "00000-99999",
+      "reps": 3,
+      "rows": 39522,
+      "mb": 337.32,
+      "ttfr_ms_med": 76.4,
+      "ttfr_ms_all": [
+        80.0,
+        75.7,
+        76.4
+      ],
+      "total_s_med": 55.554,
+      "total_s_all": [
+        89.912,
+        55.389,
+        55.554
+      ],
+      "peak_rss_mib_med": 105.0,
+      "peak_rss_mib_all": [
+        105.0,
+        105.1,
+        104.9
+      ],
+      "idle_rss_mib_med": 91.1,
+      "post_plan_rss_mib_med": 101.3,
+      "sha256": "d403b4703a18",
+      "cols": null
+    },
+    "chunked_ma": {
+      "mode": "chunked",
+      "range": "01001-02791",
+      "reps": 3,
+      "rows": 668,
+      "mb": 5.95,
+      "ttfr_ms_med": 208.4,
+      "ttfr_ms_all": [
+        208.4,
+        208.4,
+        209.1
+      ],
+      "total_s_med": 1.149,
+      "total_s_all": [
+        1.161,
+        1.149,
+        1.149
+      ],
+      "peak_rss_mib_med": 117.3,
+      "peak_rss_mib_all": [
+        117.2,
+        117.4,
+        117.3
+      ],
+      "idle_rss_mib_med": 91.0,
+      "post_plan_rss_mib_med": 101.4,
+      "sha256": "730adbce7c3d",
+      "cols": null
+    },
+    "chunked_ca": {
+      "mode": "chunked",
+      "range": "90001-96162",
+      "reps": 3,
+      "rows": 2454,
+      "mb": 19.93,
+      "ttfr_ms_med": 228.5,
+      "ttfr_ms_all": [
+        234.5,
+        228.5,
+        223.7
+      ],
+      "total_s_med": 3.674,
+      "total_s_all": [
+        3.681,
+        3.671,
+        3.674
+      ],
+      "peak_rss_mib_med": 116.7,
+      "peak_rss_mib_all": [
+        116.5,
+        116.7,
+        117.3
+      ],
+      "idle_rss_mib_med": 91.0,
+      "post_plan_rss_mib_med": 101.4,
+      "sha256": "e13e87eca63e",
+      "cols": null
+    },
+    "chunked_national": {
+      "mode": "chunked",
+      "range": "00000-99999",
+      "reps": 3,
+      "rows": 39522,
+      "mb": 337.32,
+      "ttfr_ms_med": 1205.1,
+      "ttfr_ms_all": [
+        1246.8,
+        1205.1,
+        1193.6
+      ],
+      "total_s_med": 62.952,
+      "total_s_all": [
+        63.085,
+        62.952,
+        62.386
+      ],
+      "peak_rss_mib_med": 124.1,
+      "peak_rss_mib_all": [
+        124.1,
+        124.1,
+        123.8
+      ],
+      "idle_rss_mib_med": 91.2,
+      "post_plan_rss_mib_med": 101.4,
+      "sha256": "d403b4703a18",
+      "cols": null
+    },
+    "dict_ma": {
+      "mode": "dict_baseline",
+      "range": "01001-02791",
+      "reps": 3,
+      "rows": 668,
+      "mb": 5.95,
+      "ttfr_ms_med": 1058.4,
+      "ttfr_ms_all": [
+        1092.3,
+        1058.4,
+        1043.1
+      ],
+      "total_s_med": 1.058,
+      "total_s_all": [
+        1.092,
+        1.058,
+        1.043
+      ],
+      "peak_rss_mib_med": 147.1,
+      "peak_rss_mib_all": [
+        147.1,
+        147.0,
+        147.2
+      ],
+      "idle_rss_mib_med": 91.0,
+      "post_plan_rss_mib_med": 101.3,
+      "sha256": "730adbce7c3d",
+      "cols": null
+    },
+    "dict_ca": {
+      "mode": "dict_baseline",
+      "range": "90001-96162",
+      "reps": 3,
+      "rows": 2454,
+      "mb": 19.93,
+      "ttfr_ms_med": 3318.3,
+      "ttfr_ms_all": [
+        3328.5,
+        3318.3,
+        3313.7
+      ],
+      "total_s_med": 3.318,
+      "total_s_all": [
+        3.329,
+        3.318,
+        3.314
+      ],
+      "peak_rss_mib_med": 271.0,
+      "peak_rss_mib_all": [
+        265.1,
+        271.0,
+        271.2
+      ],
+      "idle_rss_mib_med": 97.1,
+      "post_plan_rss_mib_med": 107.3,
+      "sha256": "e13e87eca63e",
+      "cols": null
+    },
+    "cities_311": {
+      "mode": "cities_311",
+      "range": "all",
+      "reps": 3,
+      "rows": 32566,
+      "mb": 209.23,
+      "ttfr_ms_med": 1579.8,
+      "ttfr_ms_all": [
+        1805.9,
+        1579.8,
+        1400.3
+      ],
+      "total_s_med": 35.285,
+      "total_s_all": [
+        35.285,
+        35.228,
+        36.089
+      ],
+      "peak_rss_mib_med": 142.8,
+      "peak_rss_mib_all": [
+        142.8,
+        142.8,
+        137.0
+      ],
+      "idle_rss_mib_med": 96.8,
+      "post_plan_rss_mib_med": 142.8,
+      "sha256": "563aa7447550",
+      "cols": 1839
+    },
+    "cities_federal": {
+      "mode": "cities_fed",
+      "range": "all",
+      "reps": 3,
+      "rows": 32566,
+      "mb": 206.12,
+      "ttfr_ms_med": 473.2,
+      "ttfr_ms_all": [
+        473.2,
+        486.6,
+        175.0
+      ],
+      "total_s_med": 33.256,
+      "total_s_all": [
+        33.832,
+        33.256,
+        32.796
+      ],
+      "peak_rss_mib_med": 117.4,
+      "peak_rss_mib_all": [
+        117.4,
+        117.4,
+        117.4
+      ],
+      "idle_rss_mib_med": 97.1,
+      "post_plan_rss_mib_med": 99.5,
+      "sha256": "5a269d31b7be",
+      "cols": 1799
+    },
+    "concurrent4_ca": {
+      "mode": "concurrent4",
+      "range": "90001-96162",
+      "reps": 3,
+      "rows": 9816,
+      "mb": 79.72,
+      "ttfr_ms_med": 721.3,
+      "ttfr_ms_all": [
+        721.3,
+        693.9,
+        724.5
+      ],
+      "total_s_med": 25.53,
+      "total_s_all": [
+        25.53,
+        25.224,
+        25.605
+      ],
+      "peak_rss_mib_med": 152.4,
+      "peak_rss_mib_all": [
+        152.3,
+        152.4,
+        152.8
+      ],
+      "idle_rss_mib_med": 97.0,
+      "post_plan_rss_mib_med": null,
+      "sha256": [
+        "e13e87eca63e"
+      ],
+      "cols": null
+    },
+    "dict_national": {
+      "error": "Command '['/data/us/.venv/bin/python', '/tmp/bench_sigir_r2.py', '--worker', 'dict_baseline', '00000', '99999']' died with <Signals.SIGKILL: 9>."
+    }
+  },
+  "http_interference": {
+    "idle_live_port_5008": {
+      "map_state": {
+        "n": 15,
+        "bytes": 1972,
+        "p50_ms": 18.0,
+        "p95_ms": 44.7,
+        "max_ms": 44.7
+      },
+      "map_county": {
+        "n": 15,
+        "bytes": 139000,
+        "p50_ms": 17.6,
+        "p95_ms": 31.6,
+        "max_ms": 31.6
+      },
+      "shapes_city_bbox": {
+        "n": 15,
+        "bytes": 42,
+        "p50_ms": 9.5,
+        "p95_ms": 10.3,
+        "max_ms": 10.3
+      },
+      "profile_pgh": {
+        "n": 15,
+        "bytes": 78396,
+        "p50_ms": 52.8,
+        "p95_ms": 63.8,
+        "max_ms": 63.8
+      },
+      "sample_zip_csv": {
+        "n": 15,
+        "bytes": 523753,
+        "p50_ms": 154.2,
+        "p95_ms": 203.9,
+        "max_ms": 203.9
+      }
+    },
+    "under_national_export_single_worker_5099": {
+      "map_state": {
+        "n": 15,
+        "bytes": 1972,
+        "p50_ms": 13.9,
+        "p95_ms": 340.5,
+        "max_ms": 340.5
+      },
+      "map_county": {
+        "n": 15,
+        "bytes": 139000,
+        "p50_ms": 19.8,
+        "p95_ms": 83.0,
+        "max_ms": 83.0
+      },
+      "shapes_city_bbox": {
+        "n": 15,
+        "bytes": 42,
+        "p50_ms": 11.3,
+        "p95_ms": 49.0,
+        "max_ms": 49.0
+      },
+      "profile_pgh": {
+        "n": 15,
+        "bytes": 78396,
+        "p50_ms": 80.4,
+        "p95_ms": 842.4,
+        "max_ms": 842.4
+      },
+      "sample_zip_csv": {
+        "n": 15,
+        "bytes": 523753,
+        "p50_ms": 354.3,
+        "p95_ms": 390.7,
+        "max_ms": 390.7
+      }
+    },
+    "bg_stream_stats": {
+      "bytes": 20971520,
+      "ttfr_ms": 298.9,
+      "runs": 1
+    }
+  },
+  "fixture_summary": {
+    "file": "paper/acs/verification/sample_us_data.db",
+    "bytes": 2101248,
+    "sha256": "4b3f9d5c72eb8772acbd699d0a7359ef4127537bafbfef10f36024e1575a5d62",
+    "zip_export_rows": 11,
+    "zip_export_cols": 2325,
+    "zip_export_sha256": "df03aa60c9ad3991da533ddfacf030f4487c0e01ee514ade20912ef4cdaaf6fd",
+    "city_federal_export_rows": 3,
+    "city_federal_export_cols": 1799,
+    "city_federal_export_sha256": "a86a97efd1b1c758d596f7b2c109eb87ada3478755619111aa0cc00cb6555d20"
+  },
+  "provenance": {
+    "snapshot_version": "v2026.12.13-r2",
+    "federal_snapshot_db_sha256": "5a011f92da374906f22e1122aec6336f98070dff49ddf5113897d9f725c3c616",
+    "federal_snapshot_gzip_sha256": "c056d6dbab84d628a3ee5be5482dabd8410c049f1ba211d2e33fa7487f00f1f1",
+    "live_us_data_db_sha256": "ef76955fb8bac1302ffacdd8451398ddee5c5954b6e87bda274589d28fb632ca",
+    "stamped_at_utc": "2026-12-13T16:59:14Z"
+  }
+}

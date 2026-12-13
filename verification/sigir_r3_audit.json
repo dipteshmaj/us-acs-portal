@@ -1,0 +1,927 @@
+{
+  "state_passthrough_3": {
+    "metrics": [
+      "median_house_value_state",
+      "room_count_apartments_state",
+      "room_count_house_state"
+    ],
+    "est_ok": 156,
+    "est_null": 0,
+    "est_mis": 0,
+    "moe_ok": 156,
+    "moe_null": 0,
+    "moe_mis": 0,
+    "per_metric": {
+      "median_house_value_state": {
+        "est_ok": 52,
+        "est_null": 0,
+        "est_mis": 0,
+        "moe_ok": 52,
+        "moe_null": 0,
+        "moe_mis": 0
+      },
+      "room_count_apartments_state": {
+        "est_ok": 52,
+        "est_null": 0,
+        "est_mis": 0,
+        "moe_ok": 52,
+        "moe_null": 0,
+        "moe_mis": 0
+      },
+      "room_count_house_state": {
+        "est_ok": 52,
+        "est_null": 0,
+        "est_mis": 0,
+        "moe_ok": 52,
+        "moe_null": 0,
+        "moe_mis": 0
+      }
+    }
+  },
+  "missing_prefix_hs_4slices": {
+    "2012": {
+      "n": 32746,
+      "pre_median_ratio": 1.803,
+      "post_median_ratio": 1.01
+    },
+    "2015": {
+      "n": 32779,
+      "pre_median_ratio": 1.896,
+      "post_median_ratio": 1.014
+    },
+    "2020": {
+      "n": 32713,
+      "pre_median_ratio": 2.189,
+      "post_median_ratio": 1.006
+    },
+    "2021": {
+      "n": 33131,
+      "pre_median_ratio": 2.23,
+      "post_median_ratio": 1.011
+    }
+  },
+  "pop_strat_and_state_oob": {
+    "pop_strat_post_backfill": {
+      "unemployed": {
+        "lt_1k": {
+          "n": 9880,
+          "p5_ratio": 0.36,
+          "med_ratio": 0.88,
+          "p95_ratio": 1.227,
+          "p95_abs_diff": 20.8,
+          "gt_10pp_n": 3221,
+          "gt_10pp_pct": 32.6,
+          "lt_0_8_pct": 42.0,
+          "gt_1_25_pct": 4.5,
+          "out_pct": 46.5
+        },
+        "1k_10k": {
+          "n": 13052,
+          "p5_ratio": 0.76,
+          "med_ratio": 0.992,
+          "p95_ratio": 1.09,
+          "p95_abs_diff": 2.01,
+          "gt_10pp_n": 48,
+          "gt_10pp_pct": 0.37,
+          "lt_0_8_pct": 5.4,
+          "gt_1_25_pct": 0.2,
+          "out_pct": 5.5
+        },
+        "10k_50k": {
+          "n": 8824,
+          "p5_ratio": 0.936,
+          "med_ratio": 1.005,
+          "p95_ratio": 1.07,
+          "p95_abs_diff": 0.2,
+          "gt_10pp_n": 0,
+          "gt_10pp_pct": 0.0,
+          "lt_0_8_pct": 0.0,
+          "gt_1_25_pct": 0.0,
+          "out_pct": 0.0
+        },
+        "50k_plus": {
+          "n": 1051,
+          "p5_ratio": 0.94,
+          "med_ratio": 1.009,
+          "p95_ratio": 1.077,
+          "p95_abs_diff": 0.12,
+          "gt_10pp_n": 0,
+          "gt_10pp_pct": 0.0,
+          "lt_0_8_pct": 0.0,
+          "gt_1_25_pct": 0.0,
+          "out_pct": 0.0
+        }
+      },
+      "income_below_poverty_level": {
+        "lt_1k": {
+          "n": 10059,
+          "p5_ratio": 0.365,
+          "med_ratio": 0.92,
+          "p95_ratio": 1.243,
+          "p95_abs_diff": 19.76,
+          "gt_10pp_n": 1595,
+          "gt_10pp_pct": 15.86,
+          "lt_0_8_pct": 28.4,
+          "gt_1_25_pct": 4.9,
+          "out_pct": 33.3
+        },
+        "1k_10k": {
+          "n": 12946,
+          "p5_ratio": 0.826,
+          "med_ratio": 0.987,
+          "p95_ratio": 1.109,
+          "p95_abs_diff": 1.75,
+          "gt_10pp_n": 70,
+          "gt_10pp_pct": 0.54,
+          "lt_0_8_pct": 3.6,
+          "gt_1_25_pct": 0.6,
+          "out_pct": 4.2
+        },
+        "10k_50k": {
+          "n": 8822,
+          "p5_ratio": 0.928,
+          "med_ratio": 1.0,
+          "p95_ratio": 1.072,
+          "p95_abs_diff": 0.39,
+          "gt_10pp_n": 1,
+          "gt_10pp_pct": 0.01,
+          "lt_0_8_pct": 0.2,
+          "gt_1_25_pct": 0.1,
+          "out_pct": 0.3
+        },
+        "50k_plus": {
+          "n": 1051,
+          "p5_ratio": 0.935,
+          "med_ratio": 1.0,
+          "p95_ratio": 1.072,
+          "p95_abs_diff": 0.23,
+          "gt_10pp_n": 0,
+          "gt_10pp_pct": 0.0,
+          "lt_0_8_pct": 0.0,
+          "gt_1_25_pct": 0.0,
+          "out_pct": 0.0
+        }
+      },
+      "high_school+": {
+        "lt_1k": {
+          "n": 10160,
+          "p5_ratio": 0.384,
+          "med_ratio": 1.107,
+          "p95_ratio": 2.704,
+          "p95_abs_diff": 20.89,
+          "gt_10pp_n": 2194,
+          "gt_10pp_pct": 21.59,
+          "lt_0_8_pct": 21.7,
+          "gt_1_25_pct": 34.1,
+          "out_pct": 55.8
+        },
+        "1k_10k": {
+          "n": 13065,
+          "p5_ratio": 0.775,
+          "med_ratio": 1.01,
+          "p95_ratio": 1.244,
+          "p95_abs_diff": 2.0,
+          "gt_10pp_n": 101,
+          "gt_10pp_pct": 0.77,
+          "lt_0_8_pct": 6.7,
+          "gt_1_25_pct": 4.7,
+          "out_pct": 11.5
+        },
+        "10k_50k": {
+          "n": 8824,
+          "p5_ratio": 0.842,
+          "med_ratio": 1.0,
+          "p95_ratio": 1.182,
+          "p95_abs_diff": 0.55,
+          "gt_10pp_n": 1,
+          "gt_10pp_pct": 0.01,
+          "lt_0_8_pct": 1.7,
+          "gt_1_25_pct": 1.9,
+          "out_pct": 3.6
+        },
+        "50k_plus": {
+          "n": 1051,
+          "p5_ratio": 0.83,
+          "med_ratio": 0.994,
+          "p95_ratio": 1.185,
+          "p95_abs_diff": 0.41,
+          "gt_10pp_n": 0,
+          "gt_10pp_pct": 0.0,
+          "lt_0_8_pct": 2.7,
+          "gt_1_25_pct": 2.3,
+          "out_pct": 4.9
+        }
+      },
+      "percent_renters_here": {
+        "lt_1k": {
+          "n": 10016,
+          "p5_ratio": 0.391,
+          "med_ratio": 0.968,
+          "p95_ratio": 1.319,
+          "p95_abs_diff": 22.24,
+          "gt_10pp_n": 2066,
+          "gt_10pp_pct": 20.63,
+          "lt_0_8_pct": 21.6,
+          "gt_1_25_pct": 7.1,
+          "out_pct": 28.7
+        },
+        "1k_10k": {
+          "n": 12930,
+          "p5_ratio": 0.844,
+          "med_ratio": 1.013,
+          "p95_ratio": 1.175,
+          "p95_abs_diff": 2.34,
+          "gt_10pp_n": 109,
+          "gt_10pp_pct": 0.84,
+          "lt_0_8_pct": 3.4,
+          "gt_1_25_pct": 2.3,
+          "out_pct": 5.7
+        },
+        "10k_50k": {
+          "n": 8822,
+          "p5_ratio": 0.891,
+          "med_ratio": 1.033,
+          "p95_ratio": 1.214,
+          "p95_abs_diff": 0.97,
+          "gt_10pp_n": 5,
+          "gt_10pp_pct": 0.06,
+          "lt_0_8_pct": 1.7,
+          "gt_1_25_pct": 3.3,
+          "out_pct": 5.0
+        },
+        "50k_plus": {
+          "n": 1051,
+          "p5_ratio": 0.9,
+          "med_ratio": 1.033,
+          "p95_ratio": 1.22,
+          "p95_abs_diff": 0.64,
+          "gt_10pp_n": 0,
+          "gt_10pp_pct": 0.0,
+          "lt_0_8_pct": 2.2,
+          "gt_1_25_pct": 3.3,
+          "out_pct": 5.5
+        }
+      },
+      "bachelors+": {
+        "lt_1k": {
+          "n": 10160,
+          "p5_ratio": 0.442,
+          "med_ratio": 1.035,
+          "p95_ratio": 2.405,
+          "p95_abs_diff": 24.41,
+          "gt_10pp_n": 2027,
+          "gt_10pp_pct": 19.95,
+          "lt_0_8_pct": 21.1,
+          "gt_1_25_pct": 25.3,
+          "out_pct": 46.3
+        },
+        "1k_10k": {
+          "n": 13065,
+          "p5_ratio": 0.679,
+          "med_ratio": 0.955,
+          "p95_ratio": 1.236,
+          "p95_abs_diff": 3.41,
+          "gt_10pp_n": 120,
+          "gt_10pp_pct": 0.92,
+          "lt_0_8_pct": 14.6,
+          "gt_1_25_pct": 4.5,
+          "out_pct": 19.1
+        },
+        "10k_50k": {
+          "n": 8824,
+          "p5_ratio": 0.757,
+          "med_ratio": 0.982,
+          "p95_ratio": 1.28,
+          "p95_abs_diff": 1.32,
+          "gt_10pp_n": 5,
+          "gt_10pp_pct": 0.06,
+          "lt_0_8_pct": 8.1,
+          "gt_1_25_pct": 6.1,
+          "out_pct": 14.2
+        },
+        "50k_plus": {
+          "n": 1051,
+          "p5_ratio": 0.757,
+          "med_ratio": 0.978,
+          "p95_ratio": 1.212,
+          "p95_abs_diff": 0.7,
+          "gt_10pp_n": 0,
+          "gt_10pp_pct": 0.0,
+          "lt_0_8_pct": 7.0,
+          "gt_1_25_pct": 3.2,
+          "out_pct": 10.3
+        }
+      }
+    },
+    "state_oob_diagnosis": {
+      "unemployed": {
+        "n_oob": 13,
+        "max_off_moe_among_oob": 0.2,
+        "n_oob_with_off_moe_le_0_2": 13,
+        "max_abs_diff_among_oob": 0.05,
+        "examples": [
+          {
+            "state": "01",
+            "off_moe": 0.1,
+            "db_moe": 0.13,
+            "ratio": 1.3,
+            "abs_diff": 0.03
+          },
+          {
+            "state": "05",
+            "off_moe": 0.2,
+            "db_moe": 0.16,
+            "ratio": 0.8,
+            "abs_diff": 0.04
+          },
+          {
+            "state": "06",
+            "off_moe": 0.1,
+            "db_moe": 0.05,
+            "ratio": 0.5,
+            "abs_diff": 0.05
+          },
+          {
+            "state": "12",
+            "off_moe": 0.1,
+            "db_moe": 0.08,
+            "ratio": 0.8,
+            "abs_diff": 0.02
+          },
+          {
+            "state": "19",
+            "off_moe": 0.1,
+            "db_moe": 0.14,
+            "ratio": 1.4,
+            "abs_diff": 0.04
+          }
+        ]
+      },
+      "income_below_poverty_level": {
+        "n_oob": 11,
+        "max_off_moe_among_oob": 0.2,
+        "n_oob_with_off_moe_le_0_2": 11,
+        "max_abs_diff_among_oob": 0.05,
+        "examples": [
+          {
+            "state": "12",
+            "off_moe": 0.1,
+            "db_moe": 0.13,
+            "ratio": 1.3,
+            "abs_diff": 0.03
+          },
+          {
+            "state": "17",
+            "off_moe": 0.1,
+            "db_moe": 0.15,
+            "ratio": 1.5,
+            "abs_diff": 0.05
+          },
+          {
+            "state": "25",
+            "off_moe": 0.1,
+            "db_moe": 0.15,
+            "ratio": 1.5,
+            "abs_diff": 0.05
+          },
+          {
+            "state": "27",
+            "off_moe": 0.2,
+            "db_moe": 0.16,
+            "ratio": 0.8,
+            "abs_diff": 0.04
+          },
+          {
+            "state": "34",
+            "off_moe": 0.2,
+            "db_moe": 0.15,
+            "ratio": 0.75,
+            "abs_diff": 0.05
+          }
+        ]
+      },
+      "high_school+": {
+        "n_oob": 13,
+        "max_off_moe_among_oob": 0.2,
+        "n_oob_with_off_moe_le_0_2": 13,
+        "max_abs_diff_among_oob": 0.06,
+        "examples": [
+          {
+            "state": "04",
+            "off_moe": 0.1,
+            "db_moe": 0.15,
+            "ratio": 1.5,
+            "abs_diff": 0.05
+          },
+          {
+            "state": "06",
+            "off_moe": 0.1,
+            "db_moe": 0.08,
+            "ratio": 0.8,
+            "abs_diff": 0.02
+          },
+          {
+            "state": "08",
+            "off_moe": 0.1,
+            "db_moe": 0.13,
+            "ratio": 1.3,
+            "abs_diff": 0.03
+          },
+          {
+            "state": "13",
+            "off_moe": 0.1,
+            "db_moe": 0.13,
+            "ratio": 1.3,
+            "abs_diff": 0.03
+          },
+          {
+            "state": "18",
+            "off_moe": 0.2,
+            "db_moe": 0.14,
+            "ratio": 0.7,
+            "abs_diff": 0.06
+          }
+        ]
+      },
+      "percent_renters_here": {
+        "n_oob": 6,
+        "max_off_moe_among_oob": 0.4,
+        "n_oob_with_off_moe_le_0_2": 2,
+        "max_abs_diff_among_oob": 0.1,
+        "examples": [
+          {
+            "state": "05",
+            "off_moe": 0.4,
+            "db_moe": 0.3,
+            "ratio": 0.75,
+            "abs_diff": 0.1
+          },
+          {
+            "state": "06",
+            "off_moe": 0.2,
+            "db_moe": 0.16,
+            "ratio": 0.8,
+            "abs_diff": 0.04
+          },
+          {
+            "state": "13",
+            "off_moe": 0.3,
+            "db_moe": 0.23,
+            "ratio": 0.767,
+            "abs_diff": 0.07
+          },
+          {
+            "state": "36",
+            "off_moe": 0.2,
+            "db_moe": 0.14,
+            "ratio": 0.7,
+            "abs_diff": 0.06
+          },
+          {
+            "state": "39",
+            "off_moe": 0.3,
+            "db_moe": 0.23,
+            "ratio": 0.767,
+            "abs_diff": 0.07
+          }
+        ]
+      },
+      "bachelors+": {
+        "n_oob": 12,
+        "max_off_moe_among_oob": 0.6,
+        "n_oob_with_off_moe_le_0_2": 4,
+        "max_abs_diff_among_oob": 0.27,
+        "examples": [
+          {
+            "state": "02",
+            "off_moe": 0.5,
+            "db_moe": 0.63,
+            "ratio": 1.26,
+            "abs_diff": 0.13
+          },
+          {
+            "state": "06",
+            "off_moe": 0.2,
+            "db_moe": 0.13,
+            "ratio": 0.65,
+            "abs_diff": 0.07
+          },
+          {
+            "state": "11",
+            "off_moe": 0.6,
+            "db_moe": 0.87,
+            "ratio": 1.45,
+            "abs_diff": 0.27
+          },
+          {
+            "state": "12",
+            "off_moe": 0.2,
+            "db_moe": 0.16,
+            "ratio": 0.8,
+            "abs_diff": 0.04
+          },
+          {
+            "state": "13",
+            "off_moe": 0.3,
+            "db_moe": 0.23,
+            "ratio": 0.767,
+            "abs_diff": 0.07
+          }
+        ]
+      }
+    }
+  },
+  "factual_details": {
+    "all_null_acs5_2020": [
+      "white_house_value",
+      "white_house_value_moe",
+      "black_house_value",
+      "black_house_value_moe",
+      "other_race_house_value",
+      "other_race_house_value_moe",
+      "mixed_race_house_value",
+      "mixed_race_house_value_moe",
+      "hispanic_house_value",
+      "hispanic_house_value_moe"
+    ],
+    "all_null_acs5_2021": [
+      "white_house_value",
+      "white_house_value_moe",
+      "black_house_value",
+      "black_house_value_moe",
+      "other_race_house_value",
+      "other_race_house_value_moe",
+      "mixed_race_house_value",
+      "mixed_race_house_value_moe",
+      "hispanic_house_value",
+      "hispanic_house_value_moe"
+    ],
+    "state_edge_keys": {
+      "gaz_vs_irs_disagree": [
+        "03579",
+        "42223",
+        "56219",
+        "57648",
+        "72338",
+        "79837",
+        "82063",
+        "82930",
+        "83120",
+        "86515",
+        "87328",
+        "89024",
+        "89421",
+        "97635"
+      ],
+      "irs_multi_year_switch": [
+        "71749",
+        "73949"
+      ],
+      "overlap": [],
+      "union_count": 16
+    },
+    "irs_supporting_medians": {
+      "suppressed_2006_in_2007": {
+        "n": 16328,
+        "med_returns_2007": 280.0,
+        "med_avg_agi_2007": 32152
+      },
+      "numeric_2006_in_2007": {
+        "n": 21833,
+        "med_returns_2007": 3353,
+        "med_avg_agi_2007": 44232
+      },
+      "dropped_in_2008_from_2007": {
+        "n": 9646,
+        "med_returns_2007": 130.0,
+        "med_avg_agi_2007": 30818
+      },
+      "retained_in_2008_from_2007": {
+        "n": 28897,
+        "med_returns_2007": 1902,
+        "med_avg_agi_2007": 40376
+      }
+    },
+    "city_data_68_check": {
+      "n_with_pearson_r": 70,
+      "misparsed_in_68": [
+        "white",
+        "black",
+        "asian",
+        "hispanic",
+        "2+_races",
+        "american_indian",
+        "other_race"
+      ],
+      "misparsed_evidence": {
+        "white": {
+          "n": 3621,
+          "pearson_r": 0.9407,
+          "median_ratio": 1.0092
+        },
+        "black": {
+          "n": 17274,
+          "pearson_r": 0.994,
+          "median_ratio": 1.0067
+        },
+        "asian": {
+          "n": 15624,
+          "pearson_r": 0.9917,
+          "median_ratio": 1.0037
+        },
+        "hispanic": {
+          "n": 21786,
+          "pearson_r": 0.9905,
+          "median_ratio": 1.0047
+        },
+        "2+_races": {
+          "n": 24117,
+          "pearson_r": 0.9781,
+          "median_ratio": 1.0036
+        },
+        "american_indian": {
+          "n": 8708,
+          "pearson_r": 0.9207,
+          "median_ratio": 1.0
+        },
+        "other_race": {
+          "n": 11064,
+          "pearson_r": 0.9609,
+          "median_ratio": 1.0
+        },
+        "income_below_50_pct_poverty_level": {
+          "n": 1,
+          "median_abs_diff": 2.02
+        }
+      },
+      "misparsed_count": 8
+    },
+    "three11_restricted_counts": {
+      "restricted_total_sources": 37,
+      "restricted_extracted_sources": 36,
+      "restricted_extracted_places": 34,
+      "nonrestricted_extracted_places": 94
+    },
+    "acs_metric_count": 71,
+    "acs_metric_names": [
+      "2+_races",
+      "2_unit_house_value",
+      "3_4_unit_house_value",
+      "5+_unit_house_value",
+      "american_indian",
+      "asian",
+      "attached_house_value",
+      "avg_household_size",
+      "bachelors+",
+      "black",
+      "black_house_value",
+      "detached_house_value",
+      "divorced",
+      "females",
+      "food_stamps",
+      "foreign_born",
+      "graduate+",
+      "high_school+",
+      "hispanic",
+      "hispanic_house_value",
+      "households",
+      "houses_and_condos",
+      "houses_with_mortgage",
+      "houses_without_mortgage",
+      "housing_costs_mortgage",
+      "housing_costs_no_mortgage",
+      "income_below_50_pct_poverty_level",
+      "income_below_poverty_level",
+      "males",
+      "median_age",
+      "median_house_value_here",
+      "median_house_value_state",
+      "median_household_income",
+      "median_property_tax_mortgage",
+      "median_property_tax_no_mortgage",
+      "mixed_race_house_value",
+      "never_married",
+      "no_food_stamps",
+      "now_married",
+      "other_race",
+      "other_race_house_value",
+      "pct_english_speaking",
+      "pct_family_households",
+      "pct_student_private_1_8_here",
+      "pct_student_private_1_8_state",
+      "pct_student_private_9_12_here",
+      "pct_student_private_9_12_state",
+      "pct_student_undergrad_here",
+      "pct_student_undergrad_state",
+      "pct_unmarried_households",
+      "percent_renters_here",
+      "percent_renters_state",
+      "population",
+      "property_tax_paid_here",
+      "property_tax_paid_state",
+      "renter_occupied_apartments",
+      "room_count_apartments_here",
+      "room_count_apartments_state",
+      "room_count_house_here",
+      "room_count_house_state",
+      "separated",
+      "student_private_1_8_here",
+      "student_private_9_12_here",
+      "student_undergrad_here",
+      "unemployed",
+      "white",
+      "white_house_value",
+      "widowed",
+      "women_gave_birth",
+      "women_no_birth",
+      "work_commute"
+    ]
+  },
+  "snapshot_summary": {
+    "db_filename": "us_federal_20261213.db",
+    "db_size_bytes": 868847616,
+    "db_sha256": "5a011f92da374906f22e1122aec6336f98070dff49ddf5113897d9f725c3c616",
+    "gzip_filename": "us_federal_20261213.db.gz",
+    "gzip_size_bytes": 290323388,
+    "gzip_sha256": "c056d6dbab84d628a3ee5be5482dabd8410c049f1ba211d2e33fa7487f00f1f1",
+    "public_download_url": "https://kripon.com/us/api/snapshot/us_federal.db.gz",
+    "public_manifest_url": "https://kripon.com/us/api/snapshot/federal_manifest.json",
+    "excluded_tables": [
+      "zip_data",
+      "zip_percentiles",
+      "scraped_columns",
+      "scraper_state"
+    ],
+    "table_count": 101
+  },
+  "sample_fixture": {
+    "file": "sample_us_data.db",
+    "size_bytes": 2682880,
+    "sha256": "d46057ee2d49171bec8e3068093e6cfc6f748105925790044bc659ae992a5539",
+    "table_count": 101,
+    "zip_union_count": 11,
+    "zip_union_keys": [
+      "00501",
+      "00601",
+      "00604",
+      "00936",
+      "01001",
+      "01002",
+      "01003",
+      "01005",
+      "03579",
+      "15213",
+      "90210"
+    ],
+    "acs_2024_zcta_rows": 8,
+    "place_union_count": 3,
+    "place_union_keys": [
+      "0205200",
+      "3350260",
+      "4261000"
+    ],
+    "acs_2024_place_rows": 2,
+    "state_keys": [
+      "02",
+      "06",
+      "23",
+      "25",
+      "33",
+      "36",
+      "42",
+      "72"
+    ],
+    "county_keys": [
+      "02020",
+      "06037",
+      "25013",
+      "33011",
+      "42003",
+      "72001"
+    ]
+  },
+  "provenance": {
+    "snapshot_version": "v2026.12.13-r2",
+    "federal_snapshot_db_sha256": "5a011f92da374906f22e1122aec6336f98070dff49ddf5113897d9f725c3c616",
+    "federal_snapshot_gzip_sha256": "c056d6dbab84d628a3ee5be5482dabd8410c049f1ba211d2e33fa7487f00f1f1",
+    "live_us_data_db_sha256": "ef76955fb8bac1302ffacdd8451398ddee5c5954b6e87bda274589d28fb632ca",
+    "stamped_at_utc": "2026-12-13T16:59:14Z"
+  },
+  "state_18_post_backfill": {
+    "bachelors+": {
+      "table": "DP02",
+      "n": 51,
+      "est_ok": 51,
+      "med_moe_ratio": 0.967
+    },
+    "divorced": {
+      "table": "S1201",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 0.9
+    },
+    "graduate+": {
+      "table": "DP02",
+      "n": 51,
+      "est_ok": 51,
+      "med_moe_ratio": 1.0
+    },
+    "high_school+": {
+      "table": "DP02",
+      "n": 51,
+      "est_ok": 51,
+      "med_moe_ratio": 1.0
+    },
+    "income_below_poverty_level": {
+      "table": "S1701",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 1.0
+    },
+    "never_married": {
+      "table": "S1201",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 0.85
+    },
+    "now_married": {
+      "table": "S1201",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 0.8
+    },
+    "pct_english_speaking": {
+      "table": "DP02",
+      "n": 51,
+      "est_ok": 51,
+      "med_moe_ratio": 1.0
+    },
+    "pct_student_private_9_12_here": {
+      "table": "S1401",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 0.954
+    },
+    "pct_student_undergrad_here": {
+      "table": "S1401",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 0.971
+    },
+    "pct_unmarried_households": {
+      "table": "DP02",
+      "n": 51,
+      "est_ok": 51,
+      "med_moe_ratio": 1.0
+    },
+    "percent_renters_here": {
+      "table": "DP04",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 0.914
+    },
+    "separated": {
+      "table": "S1201",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 0.6
+    },
+    "student_private_9_12_here": {
+      "table": "S1401",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 0.962
+    },
+    "student_undergrad_here": {
+      "table": "S1401",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 1.002
+    },
+    "unemployed": {
+      "table": "DP03",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 1.0
+    },
+    "widowed": {
+      "table": "S1201",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 0.8
+    },
+    "work_commute": {
+      "table": "DP03",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 1.483
+    }
+  },
+  "bachelors_lt1k_same_procedure": {
+    "n": 10160,
+    "pre_prune_p95_lin": 54.98,
+    "post_prune_p95_lin": 24.41,
+    "pre_prune_p95_idx": 54.97,
+    "post_prune_p95_idx": 24.41
+  }
+}

@@ -1,0 +1,1274 @@
+{
+ "acs_product": "ACS 5-year (2020-2024) table-based summary file",
+ "acs_year_validated": 2024,
+ "validated_against": "city-data.com values in the live DB (2024-labelled pages), 2026-11-29",
+ "city_data_rule": "city-data.com publishes round(ACS 5-year ZCTA value x ACS 1-year state value / ACS 5-year state value); its _state columns are ACS 1-year state values",
+ "tables": [
+  "B01001",
+  "B01002",
+  "B01003",
+  "B03002",
+  "B05002",
+  "B08013",
+  "B08303",
+  "B11001",
+  "B11008",
+  "B12001",
+  "B13002",
+  "B14002",
+  "B15003",
+  "B17001",
+  "B19013",
+  "B22010",
+  "B23025",
+  "B25001",
+  "B25003",
+  "B25010",
+  "B25021",
+  "B25032",
+  "B25077",
+  "B25077B",
+  "B25077F",
+  "B25077G",
+  "B25077H",
+  "B25077I",
+  "B25080",
+  "B25081",
+  "B25088",
+  "B25103",
+  "C16001",
+  "C17002"
+ ],
+ "metrics": {
+  "population": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B01003_001"
+   ],
+   "geo": "zcta",
+   "label": "Total population (B01003), all persons",
+   "evidence": {
+    "n": 109,
+    "pearson_r": 1.0,
+    "median_ratio": 1.0325,
+    "city_data_exact_share": 1.0
+   }
+  },
+  "houses_and_condos": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B25001_001"
+   ],
+   "geo": "zcta",
+   "label": "Total housing units (B25001), occupied + vacant, all structure types",
+   "note": "city-data.com's label is ambiguous; this formula reproduces its figure. Alternative: Owner-occupied housing units (what city-data's 'houses and condos' wording elsewhere means)",
+   "evidence": {
+    "n": 30992,
+    "pearson_r": 0.9999,
+    "median_ratio": 1.0142,
+    "city_data_exact_share": 0.9795
+   }
+  },
+  "renter_occupied_apartments": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B25003_003"
+   ],
+   "geo": "zcta",
+   "label": "Renter-occupied housing units (B25003), all structure types",
+   "evidence": {
+    "n": 30992,
+    "pearson_r": 0.9998,
+    "median_ratio": 1.0161,
+    "city_data_exact_share": 0.9793
+   }
+  },
+  "percent_renters_here": {
+   "status": "mapped",
+   "kind": "percent",
+   "num": [
+    "B25003_003"
+   ],
+   "den": [
+    "B25003_001"
+   ],
+   "geo": "zcta",
+   "label": "Renter-occupied share of occupied housing units (B25003)",
+   "evidence": {
+    "n": 30894,
+    "pearson_r": 0.9724,
+    "median_abs_diff": 0.316,
+    "city_data_exact_share": 0.9215
+   }
+  },
+  "percent_renters_state": {
+   "status": "mapped",
+   "kind": "percent",
+   "num": [
+    "B25003_003"
+   ],
+   "den": [
+    "B25003_001"
+   ],
+   "geo": "state",
+   "label": "State renter-occupied share of occupied housing units (B25003)",
+   "evidence": {
+    "n": 31057,
+    "pearson_r": 0.9851,
+    "median_abs_diff": 0.366
+   }
+  },
+  "houses_with_mortgage": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B25081_002"
+   ],
+   "geo": "zcta",
+   "label": "Owner-occupied units with a mortgage, contract to purchase or similar debt (B25081_002; includes home-equity-only loans)",
+   "evidence": {
+    "n": 31063,
+    "pearson_r": 0.9997,
+    "median_ratio": 1.003,
+    "city_data_exact_share": 0.8065
+   }
+  },
+  "houses_without_mortgage": {
+   "status": "approximate",
+   "kind": "value",
+   "num": [
+    "B25081_009"
+   ],
+   "geo": "zcta",
+   "label": "Owner-occupied housing units without a mortgage (true concept of the label)",
+   "city_data_formula": {
+    "kind": "value",
+    "num": [
+     "B25081_008"
+    ],
+    "label": "Owner-occupied units with a home equity loan but no primary mortgage (B25081_008) -- what city-data prints as 'Houses without a mortgage'",
+    "evidence": {
+     "n": 21193,
+     "pearson_r": 0.9482,
+     "median_ratio": 0.9167,
+     "city_data_exact_share": 0.9842
+    }
+   },
+   "reason": "city-data.com's figure is a different ACS quantity (see city_data_formula); this is the concept its label names."
+  },
+  "housing_costs_mortgage": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B25088_002"
+   ],
+   "geo": "zcta",
+   "label": "Median selected monthly owner costs, units with a mortgage (B25088), dollars",
+   "evidence": {
+    "n": 28321,
+    "pearson_r": 0.9958,
+    "median_ratio": 1.0217,
+    "city_data_exact_share": 0.9901
+   }
+  },
+  "housing_costs_no_mortgage": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B25088_003"
+   ],
+   "geo": "zcta",
+   "label": "Median selected monthly owner costs, units without a mortgage (B25088), dollars",
+   "evidence": {
+    "n": 28556,
+    "pearson_r": 0.9947,
+    "median_ratio": 1.0292,
+    "city_data_exact_share": 0.9819
+   }
+  },
+  "median_household_income": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B19013_001"
+   ],
+   "geo": "zcta",
+   "label": "Median household income, past 12 months, 2024 dollars (B19013), households",
+   "evidence": {
+    "n": 29981,
+    "pearson_r": 0.9992,
+    "median_ratio": 1.0115,
+    "city_data_exact_share": 1.0
+   }
+  },
+  "median_house_value_here": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B25077_001"
+   ],
+   "geo": "zcta",
+   "label": "Median value, owner-occupied housing units (B25077), dollars",
+   "evidence": {
+    "n": 29714,
+    "pearson_r": 0.9989,
+    "median_ratio": 1.0976,
+    "city_data_exact_share": 0.9994
+   }
+  },
+  "median_house_value_state": {
+   "status": "approximate",
+   "kind": "value",
+   "num": [
+    "B25077_001"
+   ],
+   "geo": "state",
+   "label": "State median value, owner-occupied housing units (B25077), dollars",
+   "reason": "city-data shows the ACS 2024 1-YEAR state median (exact for 45/48 states); the 5-year state value used here is ~8-9% lower.",
+   "evidence": {
+    "n": 30384,
+    "pearson_r": 0.9909,
+    "median_ratio": 1.0908
+   }
+  },
+  "property_tax_paid_here": {
+   "status": "mapped",
+   "kind": "ratio_percent",
+   "num": [
+    "B25103_001"
+   ],
+   "den": [
+    "B25077_001"
+   ],
+   "geo": "zcta",
+   "label": "Median real estate taxes paid / median home value x 100 (B25103_001 / B25077_001), owner-occupied units",
+   "evidence": {
+    "n": 28853,
+    "pearson_r": 0.9954,
+    "median_abs_diff": 0.054,
+    "city_data_exact_share": 0.9976
+   }
+  },
+  "property_tax_paid_state": {
+   "status": "mapped",
+   "kind": "ratio_percent",
+   "num": [
+    "B25103_001"
+   ],
+   "den": [
+    "B25077_001"
+   ],
+   "geo": "state",
+   "label": "State median real estate taxes / median home value x 100 (B25103 / B25077)",
+   "evidence": {
+    "n": 30445,
+    "pearson_r": 0.015,
+    "median_abs_diff": 0.053
+   }
+  },
+  "median_property_tax_mortgage": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B25103_002"
+   ],
+   "geo": "zcta",
+   "label": "Median real estate taxes paid, owner units with a mortgage (B25103), dollars",
+   "evidence": {
+    "n": 27588,
+    "pearson_r": 0.9984,
+    "median_ratio": 1.035,
+    "city_data_exact_share": 0.9999
+   }
+  },
+  "median_property_tax_no_mortgage": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B25103_003"
+   ],
+   "geo": "zcta",
+   "label": "Median real estate taxes paid, owner units without a mortgage (B25103), dollars",
+   "evidence": {
+    "n": 28228,
+    "pearson_r": 0.9987,
+    "median_ratio": 1.0301,
+    "city_data_exact_share": 0.9997
+   }
+  },
+  "males": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B01001_002"
+   ],
+   "geo": "zcta",
+   "label": "Male population (B01001), all ages",
+   "evidence": {
+    "n": 32415,
+    "pearson_r": 0.9999,
+    "median_ratio": 1.0077,
+    "city_data_exact_share": 0.9937
+   }
+  },
+  "females": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B01001_026"
+   ],
+   "geo": "zcta",
+   "label": "Female population (B01001), all ages",
+   "evidence": {
+    "n": 32415,
+    "pearson_r": 0.9999,
+    "median_ratio": 1.0094,
+    "city_data_exact_share": 0.9946
+   }
+  },
+  "median_age": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B01002_001"
+   ],
+   "geo": "zcta",
+   "label": "Median age, total population (B01002), years",
+   "evidence": {
+    "n": 31933,
+    "pearson_r": 0.9997,
+    "median_ratio": 1.0092,
+    "city_data_exact_share": 0.9997
+   }
+  },
+  "avg_household_size": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B25010_001"
+   ],
+   "geo": "zcta",
+   "label": "Average household size of occupied housing units (B25010)",
+   "evidence": {
+    "n": 31794,
+    "pearson_r": 0.9978,
+    "median_ratio": 0.9865,
+    "city_data_exact_share": 1.0
+   }
+  },
+  "households": {
+   "status": "approximate",
+   "kind": "value",
+   "num": [
+    "B11001_001"
+   ],
+   "geo": "zcta",
+   "label": "Number of households (B11001)",
+   "city_data_formula": {
+    "kind": "value",
+    "num": [
+     "B09019_001"
+    ],
+    "label": "Total population in the household-type-by-relationship table (B09019_001; persons incl. group quarters) -- what city-data prints as 'Households:'",
+    "evidence": {
+     "n": 32229,
+     "pearson_r": 0.9999,
+     "median_ratio": 1.0092,
+     "city_data_exact_share": 0.9918
+    }
+   },
+   "reason": "city-data.com's figure is a different ACS quantity (see city_data_formula); this is the concept its label names."
+  },
+  "high_school+": {
+   "status": "mapped",
+   "kind": "percent",
+   "num": [
+    "B15003_017",
+    "B15003_018",
+    "B15003_019",
+    "B15003_020",
+    "B15003_021",
+    "B15003_022",
+    "B15003_023",
+    "B15003_024",
+    "B15003_025"
+   ],
+   "moe_complement": [
+    "B15003_002",
+    "B15003_003",
+    "B15003_004",
+    "B15003_005",
+    "B15003_006",
+    "B15003_007",
+    "B15003_008",
+    "B15003_009",
+    "B15003_010",
+    "B15003_011",
+    "B15003_012",
+    "B15003_013",
+    "B15003_014",
+    "B15003_015",
+    "B15003_016"
+   ],
+   "den": [
+    "B15003_001"
+   ],
+   "geo": "zcta",
+   "label": "High school graduate (incl. GED) or higher, % of population 25 years and over (B15003)",
+   "evidence": {
+    "n": 32142,
+    "pearson_r": 0.9936,
+    "median_abs_diff": 0.551
+   }
+  },
+  "bachelors+": {
+   "status": "mapped",
+   "kind": "percent",
+   "num": [
+    "B15003_022",
+    "B15003_023",
+    "B15003_024",
+    "B15003_025"
+   ],
+   "den": [
+    "B15003_001"
+   ],
+   "geo": "zcta",
+   "label": "Bachelor's degree or higher, % of population 25 years and over (B15003)",
+   "evidence": {
+    "n": 32142,
+    "pearson_r": 0.9996,
+    "median_abs_diff": 0.706
+   }
+  },
+  "graduate+": {
+   "status": "mapped",
+   "kind": "percent",
+   "num": [
+    "B15003_023",
+    "B15003_024",
+    "B15003_025"
+   ],
+   "den": [
+    "B15003_001"
+   ],
+   "geo": "zcta",
+   "label": "Graduate or professional degree, % of population 25 years and over (B15003)",
+   "evidence": {
+    "n": 32142,
+    "pearson_r": 0.9994,
+    "median_abs_diff": 0.337
+   }
+  },
+  "unemployed": {
+   "status": "mapped",
+   "kind": "percent",
+   "num": [
+    "B23025_005"
+   ],
+   "den": [
+    "B23025_003"
+   ],
+   "geo": "zcta",
+   "label": "Unemployment rate: unemployed / civilian labor force, population 16+ (B23025)",
+   "evidence": {
+    "n": 28390,
+    "pearson_r": 0.882,
+    "median_abs_diff": 0.536
+   }
+  },
+  "work_commute": {
+   "status": "mapped",
+   "kind": "ratio",
+   "num": [
+    "B08013_001"
+   ],
+   "den": [
+    "B08303_001"
+   ],
+   "geo": "zcta",
+   "label": "Mean travel time to work, minutes: aggregate travel time / workers 16+ who did not work from home (B08013 / B08303)",
+   "evidence": {
+    "n": 29747,
+    "pearson_r": 0.999,
+    "median_ratio": 1.024,
+    "city_data_exact_share": 0.9997
+   }
+  },
+  "never_married": {
+   "status": "mapped",
+   "kind": "percent",
+   "num": [
+    "B12001_003",
+    "B12001_012"
+   ],
+   "den": [
+    "B12001_001"
+   ],
+   "geo": "zcta",
+   "label": "Never married, % of population 15 years and over (B12001)",
+   "evidence": {
+    "n": 32188,
+    "pearson_r": 0.9987,
+    "median_abs_diff": 0.263
+   }
+  },
+  "now_married": {
+   "status": "mapped",
+   "kind": "percent",
+   "num": [
+    "B12001_004",
+    "-B12001_007",
+    "B12001_013",
+    "-B12001_016"
+   ],
+   "den": [
+    "B12001_001"
+   ],
+   "geo": "zcta",
+   "label": "Now married except separated, % of population 15 years and over (B12001)",
+   "evidence": {
+    "n": 32188,
+    "pearson_r": 0.9939,
+    "median_abs_diff": 0.668
+   }
+  },
+  "separated": {
+   "status": "mapped",
+   "kind": "percent",
+   "num": [
+    "B12001_007",
+    "B12001_016"
+   ],
+   "den": [
+    "B12001_001"
+   ],
+   "geo": "zcta",
+   "label": "Separated, % of population 15 years and over (B12001)",
+   "evidence": {
+    "n": 32188,
+    "pearson_r": 0.9744,
+    "median_abs_diff": 0.06
+   }
+  },
+  "widowed": {
+   "status": "mapped",
+   "kind": "percent",
+   "num": [
+    "B12001_009",
+    "B12001_018"
+   ],
+   "den": [
+    "B12001_001"
+   ],
+   "geo": "zcta",
+   "label": "Widowed, % of population 15 years and over (B12001)",
+   "evidence": {
+    "n": 32188,
+    "pearson_r": 0.9985,
+    "median_abs_diff": 0.18
+   }
+  },
+  "divorced": {
+   "status": "mapped",
+   "kind": "percent",
+   "num": [
+    "B12001_010",
+    "B12001_019"
+   ],
+   "den": [
+    "B12001_001"
+   ],
+   "geo": "zcta",
+   "label": "Divorced, % of population 15 years and over (B12001)",
+   "evidence": {
+    "n": 32188,
+    "pearson_r": 0.9956,
+    "median_abs_diff": 0.391
+   }
+  },
+  "white": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B03002_003"
+   ],
+   "geo": "zcta",
+   "label": "White alone, not Hispanic or Latino, persons (B03002)",
+   "evidence": {
+    "n": 3621,
+    "pearson_r": 0.9407,
+    "median_ratio": 1.0092
+   }
+  },
+  "black": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B03002_004"
+   ],
+   "geo": "zcta",
+   "label": "Black or African American alone, not Hispanic, persons (B03002)",
+   "evidence": {
+    "n": 17274,
+    "pearson_r": 0.994,
+    "median_ratio": 1.0067
+   }
+  },
+  "asian": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B03002_006"
+   ],
+   "geo": "zcta",
+   "label": "Asian alone, not Hispanic, persons (B03002)",
+   "evidence": {
+    "n": 15624,
+    "pearson_r": 0.9917,
+    "median_ratio": 1.0037
+   }
+  },
+  "hispanic": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B03002_012"
+   ],
+   "geo": "zcta",
+   "label": "Hispanic or Latino (any race), persons (B03002)",
+   "evidence": {
+    "n": 21786,
+    "pearson_r": 0.9905,
+    "median_ratio": 1.0047
+   }
+  },
+  "2+_races": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B03002_009"
+   ],
+   "geo": "zcta",
+   "label": "Two or more races, not Hispanic, persons (B03002)",
+   "evidence": {
+    "n": 24117,
+    "pearson_r": 0.9781,
+    "median_ratio": 1.0036
+   }
+  },
+  "other_race": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B03002_008"
+   ],
+   "geo": "zcta",
+   "label": "Some other race alone, not Hispanic, persons (B03002)",
+   "evidence": {
+    "n": 11064,
+    "pearson_r": 0.9609,
+    "median_ratio": 1.0
+   }
+  },
+  "american_indian": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B03002_005"
+   ],
+   "geo": "zcta",
+   "label": "American Indian and Alaska Native alone, not Hispanic, persons (B03002)",
+   "evidence": {
+    "n": 8708,
+    "pearson_r": 0.9207,
+    "median_ratio": 1.0
+   }
+  },
+  "pct_family_households": {
+   "status": "approximate",
+   "kind": "percent",
+   "num": [
+    "B11001_002"
+   ],
+   "den": [
+    "B11001_001"
+   ],
+   "geo": "zcta",
+   "label": "Family households, % of all households (B11001)",
+   "reason": "city-data's published figure is NOT the ACS family-household share and could not be reproduced: it runs ~30% lower (city ~= 0.70 x ACS share - 1.9, r=0.81 for pop>=2000) and tracks families-with-children (city ~= 1.0 x families with own children % + 0.36 x families without % ; r=0.92). No single ratio over B11001/B11003/B11005/B11008/B09019/B11016/B25001-3/B12001 came within 3pp. The formula gives the standard ACS concept named by the label; values will change materially.",
+   "evidence": {
+    "n": 31965,
+    "pearson_r": 0.6848,
+    "median_abs_diff": 21.632
+   }
+  },
+  "pct_unmarried_households": {
+   "status": "approximate",
+   "kind": "percent",
+   "num": [
+    "B11008_002"
+   ],
+   "den": [
+    "B11008_001"
+   ],
+   "geo": "zcta",
+   "label": "Cohabiting (unmarried-partner) couple households, % of all households (B11008)",
+   "reason": "Same concept, but city-data's values agree only loosely (r~0.47 for pop>=5000 after dropping garbled values; slope ~0.5, ~65 values >100%). The 2023 fixture (8.7% for 01001) is consistent with the ACS share (9.0%), but across the snapshot agreement is weak, so city-data likely mixes an older/other source or heavy modelling. Same-sex + opposite-sex partners from B09019_012+013 / B11001_001 behave the same.",
+   "evidence": {
+    "n": 31965,
+    "pearson_r": 0.015,
+    "median_abs_diff": 2.344
+   }
+  },
+  "lesbian": {
+   "status": "unmapped",
+   "label": "Female-female unmarried-partner households, % of all households",
+   "reason": "No ZCTA-level ACS table splits same-sex couples by sex: B11009 'Coupled Households by Type' (male-male / female-female cohabiting couples) has NO 860 (ZCTA) rows in the 2024 5-year summary file (only the 52 state rows matched our ZCTA/state filter). At ZCTA level only B09019_013 (same-sex unmarried partners, sexes combined) exists, and it does not reproduce city-data (lesbian+gay vs 100*B09019_013/B11001_001: r=0.07; 0.33 for pop>=5000). city-data's text ('counted as self-reported same-sex unmarried-partner households') suggests an older decennial-census source.",
+   "evidence": {
+    "n": 0
+   }
+  },
+  "gay": {
+   "status": "unmapped",
+   "label": "Male-male unmarried-partner households, % of all households",
+   "reason": "No ZCTA-level ACS table splits same-sex couples by sex: B11009 'Coupled Households by Type' (male-male / female-female cohabiting couples) has NO 860 (ZCTA) rows in the 2024 5-year summary file (only the 52 state rows matched our ZCTA/state filter). At ZCTA level only B09019_013 (same-sex unmarried partners, sexes combined) exists, and it does not reproduce city-data (lesbian+gay vs 100*B09019_013/B11001_001: r=0.07; 0.33 for pop>=5000). city-data's text ('counted as self-reported same-sex unmarried-partner households') suggests an older decennial-census source.",
+   "evidence": {
+    "n": 0
+   }
+  },
+  "food_stamps": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B22010_002"
+   ],
+   "geo": "zcta",
+   "label": "Households that received Food Stamps/SNAP in the past 12 months (B22010)",
+   "evidence": {
+    "n": 32201,
+    "pearson_r": 0.9979,
+    "median_ratio": 0.9941,
+    "city_data_exact_share": 0.9986
+   }
+  },
+  "no_food_stamps": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B22010_005"
+   ],
+   "geo": "zcta",
+   "label": "Households that did not receive Food Stamps/SNAP in the past 12 months (B22010)",
+   "evidence": {
+    "n": 32201,
+    "pearson_r": 0.9997,
+    "median_ratio": 1.0241,
+    "city_data_exact_share": 0.9933
+   }
+  },
+  "women_gave_birth": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B13002_002"
+   ],
+   "geo": "zcta",
+   "label": "Women 15-50 who had a birth in the past 12 months (B13002)",
+   "evidence": {
+    "n": 26276,
+    "pearson_r": 0.9974,
+    "median_ratio": 0.9683,
+    "city_data_exact_share": 0.9401
+   }
+  },
+  "women_no_birth": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B13002_011"
+   ],
+   "geo": "zcta",
+   "label": "Women 15-50 who did not have a birth in the past 12 months (B13002)",
+   "evidence": {
+    "n": 31793,
+    "pearson_r": 0.9998,
+    "median_ratio": 1.0126,
+    "city_data_exact_share": 0.9867
+   }
+  },
+  "income_below_poverty_level": {
+   "status": "mapped",
+   "kind": "percent",
+   "num": [
+    "B17001_002"
+   ],
+   "den": [
+    "B17001_001"
+   ],
+   "geo": "zcta",
+   "label": "Income below poverty level, % of population for whom poverty status is determined (B17001)",
+   "evidence": {
+    "n": 30958,
+    "pearson_r": 0.9556,
+    "median_abs_diff": 0.249
+   }
+  },
+  "income_below_50_pct_poverty_level": {
+   "status": "approximate",
+   "kind": "percent",
+   "num": [
+    "C17002_002"
+   ],
+   "den": [
+    "C17002_001"
+   ],
+   "geo": "zcta",
+   "label": "Ratio of income to poverty level under 0.50, % of population for whom poverty status is determined (C17002)",
+   "reason": "Concept exists at ZCTA level (C17002 under .50), but it could not be validated: the snapshot column holds the family-households value (parser bug), and on the correctly parsed 2023 fixture city-data's figure does not reproduce C17002 (01001: 4.8% vs 2.6% ACS 2019-23, 2.8% after city-data's state adjustment; 'Whole state' 5.4% vs MA 1-yr 2023 5.05%), whereas the neighbouring 'below the poverty level' figures on the same page do reproduce (7.5% vs 7.55%; 10.4% vs 10.42%). city-data's definition for this line is unclear.",
+   "evidence": {
+    "n": 1,
+    "median_abs_diff": 2.02
+   }
+  },
+  "room_count_house_here": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B25021_002"
+   ],
+   "geo": "zcta",
+   "label": "Median number of rooms, owner-occupied units (B25021)",
+   "evidence": {
+    "n": 30893,
+    "pearson_r": 0.999,
+    "median_ratio": 1.0,
+    "city_data_exact_share": 1.0
+   }
+  },
+  "room_count_house_state": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B25021_002"
+   ],
+   "geo": "state",
+   "label": "State median number of rooms, owner-occupied units (B25021)",
+   "evidence": {
+    "n": 31290,
+    "pearson_r": 0.9928,
+    "median_ratio": 1.0
+   }
+  },
+  "room_count_apartments_here": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B25021_003"
+   ],
+   "geo": "zcta",
+   "label": "Median number of rooms, renter-occupied units (B25021)",
+   "evidence": {
+    "n": 27355,
+    "pearson_r": 0.9986,
+    "median_ratio": 1.0,
+    "city_data_exact_share": 1.0
+   }
+  },
+  "room_count_apartments_state": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B25021_003"
+   ],
+   "geo": "state",
+   "label": "State median number of rooms, renter-occupied units (B25021)",
+   "evidence": {
+    "n": 28248,
+    "pearson_r": 0.0063,
+    "median_ratio": 1.0
+   }
+  },
+  "white_house_value": {
+   "status": "approximate",
+   "kind": "value",
+   "num": [
+    "B25077H_001"
+   ],
+   "geo": "zcta",
+   "label": "Median value, owner-occupied units with White alone, not Hispanic or Latino householder (B25077H), dollars",
+   "reason": "Same concept (race-iterated median value tables exist at ZCTA level), but city-data's figures are not a simple adjustment of the ACS medians: no exact reproduction under the state 1-yr/5-yr rule (0-6% within 0.5%), and 2023 5-year agrees worse than 2024. city-data also publishes values for many zips where ACS suppresses the median (small samples), so it imputes.",
+   "evidence": {
+    "n": 28138,
+    "pearson_r": 0.9264,
+    "median_ratio": 1.0994
+   }
+  },
+  "black_house_value": {
+   "status": "approximate",
+   "kind": "value",
+   "num": [
+    "B25077B_001"
+   ],
+   "geo": "zcta",
+   "label": "Median value, owner-occupied units with Black or African American alone householder (B25077B), dollars",
+   "reason": "Same concept (race-iterated median value tables exist at ZCTA level), but city-data's figures are not a simple adjustment of the ACS medians: no exact reproduction under the state 1-yr/5-yr rule (0-6% within 0.5%), and 2023 5-year agrees worse than 2024. city-data also publishes values for many zips where ACS suppresses the median (small samples), so it imputes.",
+   "evidence": {
+    "n": 8755,
+    "pearson_r": 0.7195,
+    "median_ratio": 1.1168
+   }
+  },
+  "other_race_house_value": {
+   "status": "approximate",
+   "kind": "value",
+   "num": [
+    "B25077F_001"
+   ],
+   "geo": "zcta",
+   "label": "Median value, owner-occupied units with Some other race alone householder (B25077F), dollars",
+   "reason": "Same concept (race-iterated median value tables exist at ZCTA level), but city-data's figures are not a simple adjustment of the ACS medians: no exact reproduction under the state 1-yr/5-yr rule (0-6% within 0.5%), and 2023 5-year agrees worse than 2024. city-data also publishes values for many zips where ACS suppresses the median (small samples), so it imputes.",
+   "evidence": {
+    "n": 6604,
+    "pearson_r": 0.7601,
+    "median_ratio": 1.0783
+   }
+  },
+  "mixed_race_house_value": {
+   "status": "approximate",
+   "kind": "value",
+   "num": [
+    "B25077G_001"
+   ],
+   "geo": "zcta",
+   "label": "Median value, owner-occupied units with Two or more races householder (B25077G), dollars",
+   "reason": "Same concept (race-iterated median value tables exist at ZCTA level), but city-data's figures are not a simple adjustment of the ACS medians: no exact reproduction under the state 1-yr/5-yr rule (0-6% within 0.5%), and 2023 5-year agrees worse than 2024. city-data also publishes values for many zips where ACS suppresses the median (small samples), so it imputes.",
+   "evidence": {
+    "n": 12888,
+    "pearson_r": 0.7601,
+    "median_ratio": 1.0813
+   }
+  },
+  "hispanic_house_value": {
+   "status": "approximate",
+   "kind": "value",
+   "num": [
+    "B25077I_001"
+   ],
+   "geo": "zcta",
+   "label": "Median value, owner-occupied units with Hispanic or Latino householder (B25077I), dollars",
+   "reason": "Same concept (race-iterated median value tables exist at ZCTA level), but city-data's figures are not a simple adjustment of the ACS medians: no exact reproduction under the state 1-yr/5-yr rule (0-6% within 0.5%), and 2023 5-year agrees worse than 2024. city-data also publishes values for many zips where ACS suppresses the median (small samples), so it imputes.",
+   "evidence": {
+    "n": 11124,
+    "pearson_r": 0.791,
+    "median_ratio": 1.0839
+   }
+  },
+  "detached_house_value": {
+   "status": "mapped",
+   "kind": "ratio",
+   "num": [
+    "B25080_002"
+   ],
+   "den": [
+    "B25032_003"
+   ],
+   "geo": "zcta",
+   "label": "Mean value of owner-occupied 1-unit detached houses (B25080 / B25032), dollars",
+   "evidence": {
+    "n": 9763,
+    "pearson_r": 0.9993,
+    "median_ratio": 1.0591,
+    "city_data_exact_share": 1.0
+   }
+  },
+  "attached_house_value": {
+   "status": "mapped",
+   "kind": "ratio",
+   "num": [
+    "B25080_003"
+   ],
+   "den": [
+    "B25032_004"
+   ],
+   "geo": "zcta",
+   "label": "Mean value of owner-occupied 1-unit attached units (B25080 / B25032), dollars",
+   "evidence": {
+    "n": 2786,
+    "pearson_r": 0.9974,
+    "median_ratio": 1.0541,
+    "city_data_exact_share": 1.0
+   }
+  },
+  "2_unit_house_value": {
+   "status": "mapped",
+   "kind": "ratio",
+   "num": [
+    "B25080_004"
+   ],
+   "den": [
+    "B25032_005"
+   ],
+   "geo": "zcta",
+   "label": "Mean value of owner-occupied units in 2-unit structures (B25080 / B25032), dollars",
+   "evidence": {
+    "n": 1402,
+    "pearson_r": 0.9918,
+    "median_ratio": 1.0547,
+    "city_data_exact_share": 0.9964
+   }
+  },
+  "3_4_unit_house_value": {
+   "status": "mapped",
+   "kind": "ratio",
+   "num": [
+    "B25080_005"
+   ],
+   "den": [
+    "B25032_006"
+   ],
+   "geo": "zcta",
+   "label": "Mean value of owner-occupied units in 3-4 unit structures (B25080 / B25032), dollars",
+   "evidence": {
+    "n": 1486,
+    "pearson_r": 0.9927,
+    "median_ratio": 1.0212,
+    "city_data_exact_share": 0.9993
+   }
+  },
+  "5+_unit_house_value": {
+   "status": "mapped",
+   "kind": "ratio",
+   "num": [
+    "B25080_006"
+   ],
+   "den": [
+    "B25032_007",
+    "B25032_008",
+    "B25032_009",
+    "B25032_010"
+   ],
+   "geo": "zcta",
+   "label": "Mean value of owner-occupied units in 5+ unit structures (B25080 / B25032_007..010), dollars",
+   "evidence": {
+    "n": 1733,
+    "pearson_r": 0.9945,
+    "median_ratio": 1.0148,
+    "city_data_exact_share": 0.9988
+   }
+  },
+  "pct_english_speaking": {
+   "status": "mapped",
+   "kind": "percent",
+   "num": [
+    "C16001_002"
+   ],
+   "den": [
+    "C16001_001"
+   ],
+   "geo": "zcta",
+   "label": "Speak only English at home, % of population 5 years and over (C16001)",
+   "evidence": {
+    "n": 31896,
+    "pearson_r": 0.9909,
+    "median_abs_diff": 0.685
+   }
+  },
+  "foreign_born": {
+   "status": "mapped",
+   "kind": "value",
+   "num": [
+    "B05002_013"
+   ],
+   "geo": "zcta",
+   "label": "Foreign-born population (B05002)",
+   "evidence": {
+    "n": 32415,
+    "pearson_r": 0.9995,
+    "median_ratio": 1.0574,
+    "city_data_exact_share": 0.5305
+   }
+  },
+  "student_private_1_8_here": {
+   "status": "mapped",
+   "kind": "sum",
+   "num": [
+    "B14002_012",
+    "B14002_015",
+    "B14002_036",
+    "B14002_039"
+   ],
+   "geo": "zcta",
+   "label": "Students in private school, grades 1-8 -- B14002 (population 3+ enrolled in school, by level and public/private, both sexes)",
+   "evidence": {
+    "n": 30132,
+    "pearson_r": 0.9985,
+    "median_ratio": 1.0421,
+    "city_data_exact_share": 0.9951
+   }
+  },
+  "pct_student_private_1_8_here": {
+   "status": "mapped",
+   "kind": "percent",
+   "num": [
+    "B14002_012",
+    "B14002_015",
+    "B14002_036",
+    "B14002_039"
+   ],
+   "den": [
+    "B14002_010",
+    "B14002_013",
+    "B14002_034",
+    "B14002_037"
+   ],
+   "geo": "zcta",
+   "label": "Private share of grade 1-8 enrollment -- B14002 (population 3+ enrolled in school, by level and public/private, both sexes)",
+   "evidence": {
+    "n": 29928,
+    "pearson_r": 0.9983,
+    "median_abs_diff": 0.429,
+    "city_data_exact_share": 1.0
+   }
+  },
+  "pct_student_private_1_8_state": {
+   "status": "approximate",
+   "kind": "percent",
+   "num": [
+    "B14002_012",
+    "B14002_015",
+    "B14002_036",
+    "B14002_039"
+   ],
+   "den": [
+    "B14002_010",
+    "B14002_013",
+    "B14002_034",
+    "B14002_037"
+   ],
+   "geo": "state",
+   "label": "State private share of grade 1-8 enrollment -- B14002 (population 3+ enrolled in school, by level and public/private, both sexes)",
+   "reason": "city-data shows the ACS 2024 1-YEAR state value (exact for 46/49 states); the 5-year state value differs by a median ~0.6pp.",
+   "evidence": {
+    "n": 30364,
+    "pearson_r": 0.9458,
+    "median_abs_diff": 0.623
+   }
+  },
+  "student_private_9_12_here": {
+   "status": "mapped",
+   "kind": "sum",
+   "num": [
+    "B14002_018",
+    "B14002_042"
+   ],
+   "geo": "zcta",
+   "label": "Students in private school, grades 9-12 -- B14002 (population 3+ enrolled in school, by level and public/private, both sexes)",
+   "evidence": {
+    "n": 29478,
+    "pearson_r": 0.9964,
+    "median_ratio": 1.0476,
+    "city_data_exact_share": 0.9945
+   }
+  },
+  "pct_student_private_9_12_here": {
+   "status": "mapped",
+   "kind": "percent",
+   "num": [
+    "B14002_018",
+    "B14002_042"
+   ],
+   "den": [
+    "B14002_016",
+    "B14002_040"
+   ],
+   "geo": "zcta",
+   "label": "Private share of grade 9-12 enrollment -- B14002 (population 3+ enrolled in school, by level and public/private, both sexes)",
+   "evidence": {
+    "n": 29259,
+    "pearson_r": 0.9979,
+    "median_abs_diff": 0.303,
+    "city_data_exact_share": 1.0
+   }
+  },
+  "pct_student_private_9_12_state": {
+   "status": "approximate",
+   "kind": "percent",
+   "num": [
+    "B14002_018",
+    "B14002_042"
+   ],
+   "den": [
+    "B14002_016",
+    "B14002_040"
+   ],
+   "geo": "state",
+   "label": "State private share of grade 9-12 enrollment -- B14002 (population 3+ enrolled in school, by level and public/private, both sexes)",
+   "reason": "city-data shows the ACS 2024 1-YEAR state value (exact for 45/49 states); the 5-year state value differs by a median ~0.7pp.",
+   "evidence": {
+    "n": 29749,
+    "pearson_r": 0.8925,
+    "median_abs_diff": 0.686
+   }
+  },
+  "student_undergrad_here": {
+   "status": "mapped",
+   "kind": "sum",
+   "num": [
+    "B14002_021",
+    "B14002_045"
+   ],
+   "geo": "zcta",
+   "label": "Students in private undergraduate college -- B14002 (population 3+ enrolled in school, by level and public/private, both sexes)",
+   "evidence": {
+    "n": 21971,
+    "pearson_r": 0.9973,
+    "median_ratio": 0.96,
+    "city_data_exact_share": 0.9098
+   }
+  },
+  "pct_student_undergrad_here": {
+   "status": "mapped",
+   "kind": "percent",
+   "num": [
+    "B14002_021",
+    "B14002_045"
+   ],
+   "den": [
+    "B14002_019",
+    "B14002_043"
+   ],
+   "geo": "zcta",
+   "label": "Private share of undergraduate enrollment -- B14002 (population 3+ enrolled in school, by level and public/private, both sexes)",
+   "evidence": {
+    "n": 27746,
+    "pearson_r": 0.9983,
+    "median_abs_diff": 0.337,
+    "city_data_exact_share": 1.0
+   }
+  },
+  "pct_student_undergrad_state": {
+   "status": "approximate",
+   "kind": "percent",
+   "num": [
+    "B14002_021",
+    "B14002_045"
+   ],
+   "den": [
+    "B14002_019",
+    "B14002_043"
+   ],
+   "geo": "state",
+   "label": "State private share of undergraduate enrollment -- B14002 (population 3+ enrolled in school, by level and public/private, both sexes)",
+   "reason": "city-data shows the ACS 2024 1-YEAR state value (exact for 46/49 states); the 5-year state value differs by a median ~0.9pp.",
+   "evidence": {
+    "n": 28515,
+    "pearson_r": 0.9871,
+    "median_abs_diff": 0.884
+   }
+  }
+ }
+}
