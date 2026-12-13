@@ -1,0 +1,80 @@
+{
+  "snapshot_version": "v2026.12.13-r2",
+  "snapshot_db_sha256": "5a011f92da374906f22e1122aec6336f98070dff49ddf5113897d9f725c3c616",
+  "verified_at_utc": "2026-12-13T18:05:46Z",
+  "page_accounting": {
+    "page_size": 4096,
+    "page_count": 230526,
+    "freelist_count": 0,
+    "total_mib": 900.4922,
+    "federal_pages": 215089,
+    "federal_mib": 840.1914,
+    "legacy_pages": 15437,
+    "legacy_mib": 60.3008,
+    "buckets_pages": {
+      "acs5": 152609,
+      "census_shapes": 50304,
+      "irs_soi": 10111,
+      "census_geo": 1803,
+      "federal_meta": 187,
+      "legacy_4": 15437,
+      "sqlite_internal": 75
+    },
+    "buckets_mib": {
+      "acs5": 596.1289,
+      "census_shapes": 196.5,
+      "irs_soi": 39.4961,
+      "census_geo": 7.043,
+      "federal_meta": 0.7305,
+      "legacy_4": 60.3008,
+      "sqlite_internal": 0.293
+    },
+    "legacy_detail_pages": {
+      "zip_data": 15426,
+      "scraped_columns": 10,
+      "scraper_state": 1
+    },
+    "legacy_detail_mib": {
+      "zip_data": 60.2578,
+      "scraped_columns": 0.0391,
+      "scraper_state": 0.0039
+    },
+    "internal_detail_pages": {
+      "sqlite_schema": 75
+    }
+  },
+  "workloads": {
+    "MA_01001_02791": {
+      "rows": 668,
+      "cols": 2325,
+      "bytes": 5954126,
+      "sha256": "730adbce7c3dbc09f075a5face625b83bff749480fdcb9067dd8eabde5d909fb",
+      "sha256_prefix12": "730adbce7c3d",
+      "elapsed_s": 0.99
+    },
+    "CA_90001_96162": {
+      "rows": 2454,
+      "cols": 2325,
+      "bytes": 19930082,
+      "sha256": "e13e87eca63ec2dbbc56cbf814a53c76ee3a59d947164d673a5938360e0991c7",
+      "sha256_prefix12": "e13e87eca63e",
+      "elapsed_s": 3.27
+    },
+    "National_00000_99999": {
+      "rows": 39522,
+      "cols": 2325,
+      "bytes": 337320636,
+      "sha256": "d403b4703a182df7b27178888e9d23d314a55ba8ebde7327fbcba35ee36c80d8",
+      "sha256_prefix12": "d403b4703a18",
+      "elapsed_s": 56.52
+    },
+    "Cities_Federal_all": {
+      "rows": 32566,
+      "cols": 1799,
+      "bytes": 206119467,
+      "sha256": "5a269d31b7bec4a755c2acc8e2eafa1d24e0b351a061aa15606f84a6060c5357",
+      "sha256_prefix12": "5a269d31b7be",
+      "elapsed_s": 33.65
+    }
+  }
+}
