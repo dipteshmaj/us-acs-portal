@@ -2,8 +2,8 @@
 
 Open-source federal ingestion, declarative metric evaluation, 90% MOE propagation, constant-memory streaming CSV exporter, validation suite, and versioned federal SQLite snapshot for:
 
-> **Range-Based Small-Area Demographic Dissemination: Engineering a Multi-Year American Community Survey CSV Export and Exploration Portal**  
-> Kuheli Sai (Miami University) and Diptesh Majumdar (Microsoft)
+> **Range-Based Small-Area Demographic Dissemination: A Multi-Year American Community Survey Dataset and Streaming CSV Engine for ZIP Codes and Cities**  
+> Diptesh Majumdar (Microsoft) and Kuheli Sai (Miami University, Corresponding Author)
 
 *(Note: this public repository contains the complete federal backend pipeline, formula specifications, standalone unit/replay tests, verification scripts, and data artifacts. The live React/Leaflet web frontend and unrelated internal scraper modules reside in a separate private deployment repository.)*
 
