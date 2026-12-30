@@ -1,0 +1,36 @@
+{
+  "database": "us_federal_20261213_r2.db",
+  "run_at_utc": "2026-12-30T21:42:59Z",
+  "years": {
+    "2012": {
+      "n": 32746,
+      "pre_median_ratio": 1.803,
+      "post_median_ratio": 1.01
+    },
+    "2015": {
+      "n": 32779,
+      "pre_median_ratio": 1.896,
+      "post_median_ratio": 1.014
+    },
+    "2019": {
+      "n": 32737,
+      "pre_median_ratio": 2.044,
+      "post_median_ratio": 1.021
+    },
+    "2020": {
+      "n": 32713,
+      "pre_median_ratio": 2.189,
+      "post_median_ratio": 1.006
+    },
+    "2021": {
+      "n": 33131,
+      "pre_median_ratio": 2.23,
+      "post_median_ratio": 1.011
+    },
+    "2024": {
+      "n": 33100,
+      "pre_median_ratio": 2.4,
+      "post_median_ratio": 1.019
+    }
+  }
+}

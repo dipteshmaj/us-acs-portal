@@ -1,0 +1,328 @@
+{
+ "about": "Census subject (S) and data profile (DP) table rows that publish a computed ACS metric as is: per year, the variable whose published value equals ours (within rounding) for every ZCTA, county and state with both. Found and checked against the Census Data API; other years show the inputs instead.",
+ "metrics": {
+  "never_married": {
+   "table": "S1201",
+   "row": "Never married \u203a Population 15 years and over",
+   "years": {
+    "2011": "S1201_C06_016E",
+    "2012": "S1201_C06_016E",
+    "2013": "S1201_C06_016E",
+    "2014": "S1201_C06_016E",
+    "2015": "S1201_C06_016E",
+    "2016": "S1201_C06_016E",
+    "2017": "S1201_C06_016E",
+    "2018": "S1201_C06_016E",
+    "2019": "S1201_C06_016E",
+    "2020": "S1201_C06_016E",
+    "2021": "S1201_C06_016E",
+    "2022": "S1201_C06_016E",
+    "2023": "S1201_C06_016E",
+    "2024": "S1201_C06_016E"
+   }
+  },
+  "now_married": {
+   "table": "S1201",
+   "row": "Now married (except separated) \u203a Population 15 years and over",
+   "years": {
+    "2011": "S1201_C02_016E",
+    "2012": "S1201_C02_016E",
+    "2013": "S1201_C02_016E",
+    "2014": "S1201_C02_016E",
+    "2015": "S1201_C02_016E",
+    "2016": "S1201_C02_016E",
+    "2017": "S1201_C02_016E",
+    "2018": "S1201_C02_016E",
+    "2019": "S1201_C02_016E",
+    "2020": "S1201_C02_016E",
+    "2021": "S1201_C02_016E",
+    "2022": "S1201_C02_016E",
+    "2023": "S1201_C02_016E",
+    "2024": "S1201_C02_016E"
+   }
+  },
+  "separated": {
+   "table": "S1201",
+   "row": "Separated \u203a Population 15 years and over",
+   "years": {
+    "2011": "S1201_C05_016E",
+    "2012": "S1201_C05_016E",
+    "2013": "S1201_C05_016E",
+    "2014": "S1201_C05_016E",
+    "2015": "S1201_C05_016E",
+    "2016": "S1201_C05_016E",
+    "2017": "S1201_C05_016E",
+    "2018": "S1201_C05_016E",
+    "2019": "S1201_C05_016E",
+    "2020": "S1201_C05_016E",
+    "2021": "S1201_C05_016E",
+    "2022": "S1201_C05_016E",
+    "2023": "S1201_C05_016E",
+    "2024": "S1201_C05_016E"
+   }
+  },
+  "widowed": {
+   "table": "S1201",
+   "row": "Widowed \u203a Population 15 years and over",
+   "years": {
+    "2011": "S1201_C03_016E",
+    "2012": "S1201_C03_016E",
+    "2013": "S1201_C03_016E",
+    "2014": "S1201_C03_016E",
+    "2015": "S1201_C03_016E",
+    "2016": "S1201_C03_016E",
+    "2017": "S1201_C03_016E",
+    "2018": "S1201_C03_016E",
+    "2019": "S1201_C03_016E",
+    "2020": "S1201_C03_016E",
+    "2021": "S1201_C03_016E",
+    "2022": "S1201_C03_016E",
+    "2023": "S1201_C03_016E",
+    "2024": "S1201_C03_016E"
+   }
+  },
+  "divorced": {
+   "table": "S1201",
+   "row": "Divorced \u203a Population 15 years and over",
+   "years": {
+    "2011": "S1201_C04_016E",
+    "2012": "S1201_C04_016E",
+    "2013": "S1201_C04_016E",
+    "2014": "S1201_C04_016E",
+    "2015": "S1201_C04_016E",
+    "2016": "S1201_C04_016E",
+    "2017": "S1201_C04_016E",
+    "2018": "S1201_C04_016E",
+    "2019": "S1201_C04_016E",
+    "2020": "S1201_C04_016E",
+    "2021": "S1201_C04_016E",
+    "2022": "S1201_C04_016E",
+    "2023": "S1201_C04_016E",
+    "2024": "S1201_C04_016E"
+   }
+  },
+  "income_below_poverty_level": {
+   "table": "S1701",
+   "row": "Percent below poverty level \u203a Population for whom poverty status is determined",
+   "years": {
+    "2012": "S1701_C03_001E",
+    "2013": "S1701_C03_001E",
+    "2014": "S1701_C03_001E",
+    "2015": "S1701_C03_001E",
+    "2016": "S1701_C03_001E",
+    "2017": "S1701_C03_001E",
+    "2018": "S1701_C03_001E",
+    "2019": "S1701_C03_001E",
+    "2020": "S1701_C03_001E",
+    "2021": "S1701_C03_001E",
+    "2022": "S1701_C03_001E",
+    "2023": "S1701_C03_001E",
+    "2024": "S1701_C03_001E"
+   }
+  },
+  "unemployed": {
+   "table": "DP03",
+   "row": "EMPLOYMENT STATUS \u203a Civilian labor force \u203a Unemployment Rate",
+   "years": {
+    "2013": "DP03_0009PE",
+    "2014": "DP03_0009PE",
+    "2015": "DP03_0009PE",
+    "2016": "DP03_0009PE",
+    "2017": "DP03_0009PE",
+    "2018": "DP03_0009PE",
+    "2019": "DP03_0009PE",
+    "2020": "DP03_0009PE",
+    "2021": "DP03_0009PE",
+    "2022": "DP03_0009PE",
+    "2023": "DP03_0009PE",
+    "2024": "DP03_0009PE"
+   }
+  },
+  "work_commute": {
+   "table": "DP03",
+   "row": "COMMUTING TO WORK \u203a Workers 16 years and over \u203a Mean travel time to work (minutes)",
+   "years": {
+    "2011": "DP03_0025E",
+    "2012": "DP03_0025E",
+    "2013": "DP03_0025E",
+    "2014": "DP03_0025E",
+    "2015": "DP03_0025E",
+    "2016": "DP03_0025E",
+    "2017": "DP03_0025E",
+    "2018": "DP03_0025E",
+    "2019": "DP03_0025E",
+    "2020": "DP03_0025E",
+    "2021": "DP03_0025E",
+    "2022": "DP03_0025E",
+    "2023": "DP03_0025E",
+    "2024": "DP03_0025E"
+   }
+  },
+  "high_school+": {
+   "table": "DP02",
+   "row": "EDUCATIONAL ATTAINMENT \u203a Population 25 years and over \u203a High school graduate or higher",
+   "years": {
+    "2012": "DP02_0066PE",
+    "2013": "DP02_0066PE",
+    "2014": "DP02_0066PE",
+    "2015": "DP02_0066PE",
+    "2016": "DP02_0066PE",
+    "2017": "DP02_0066PE",
+    "2018": "DP02_0066PE",
+    "2019": "DP02_0067PE",
+    "2020": "DP02_0067PE",
+    "2021": "DP02_0067PE",
+    "2022": "DP02_0067PE",
+    "2023": "DP02_0067PE",
+    "2024": "DP02_0067PE"
+   }
+  },
+  "bachelors+": {
+   "table": "DP02",
+   "row": "EDUCATIONAL ATTAINMENT \u203a Population 25 years and over \u203a Bachelor's degree or higher",
+   "years": {
+    "2012": "DP02_0067PE",
+    "2017": "DP02_0067PE",
+    "2018": "DP02_0067PE",
+    "2019": "DP02_0068PE",
+    "2020": "DP02_0068PE",
+    "2021": "DP02_0068PE",
+    "2022": "DP02_0068PE",
+    "2023": "DP02_0068PE",
+    "2024": "DP02_0068PE"
+   }
+  },
+  "graduate+": {
+   "table": "DP02",
+   "row": "EDUCATIONAL ATTAINMENT \u203a Population 25 years and over \u203a Graduate or professional degree",
+   "years": {
+    "2012": "DP02_0065PE",
+    "2013": "DP02_0065PE",
+    "2014": "DP02_0065PE",
+    "2015": "DP02_0065PE",
+    "2016": "DP02_0065PE",
+    "2017": "DP02_0065PE",
+    "2018": "DP02_0065PE",
+    "2019": "DP02_0066PE",
+    "2020": "DP02_0066PE",
+    "2021": "DP02_0066PE",
+    "2022": "DP02_0066PE",
+    "2023": "DP02_0066PE",
+    "2024": "DP02_0066PE"
+   }
+  },
+  "pct_english_speaking": {
+   "table": "DP02",
+   "row": "LANGUAGE SPOKEN AT HOME \u203a Population 5 years and over \u203a English only",
+   "years": {
+    "2016": "DP02_0111PE",
+    "2017": "DP02_0111PE",
+    "2018": "DP02_0111PE",
+    "2019": "DP02_0112PE",
+    "2020": "DP02_0113PE",
+    "2021": "DP02_0113PE",
+    "2022": "DP02_0113PE",
+    "2023": "DP02_0113PE",
+    "2024": "DP02_0113PE"
+   }
+  },
+  "pct_unmarried_households": {
+   "table": "DP02",
+   "row": "HOUSEHOLDS BY TYPE \u203a Total households \u203a Cohabiting couple household",
+   "years": {
+    "2019": "DP02_0004PE",
+    "2020": "DP02_0004PE",
+    "2021": "DP02_0004PE",
+    "2022": "DP02_0004PE",
+    "2023": "DP02_0004PE",
+    "2024": "DP02_0004PE"
+   }
+  },
+  "percent_renters_here": {
+   "table": "DP04",
+   "row": "HOUSING TENURE \u203a Occupied housing units \u203a Renter-occupied",
+   "years": {
+    "2011": "DP04_0046PE",
+    "2012": "DP04_0046PE",
+    "2013": "DP04_0046PE",
+    "2014": "DP04_0046PE",
+    "2015": "DP04_0047PE",
+    "2016": "DP04_0047PE",
+    "2017": "DP04_0047PE",
+    "2018": "DP04_0047PE",
+    "2019": "DP04_0047PE",
+    "2020": "DP04_0047PE",
+    "2021": "DP04_0047PE",
+    "2022": "DP04_0047PE",
+    "2023": "DP04_0047PE",
+    "2024": "DP04_0047PE"
+   }
+  },
+  "student_private_9_12_here": {
+   "table": "S1401",
+   "row": "In private school \u203a Population 3 years and over enrolled in school \u203a Kindergarten to 12th grade \u203a High school: grade 9 to grade 12",
+   "years": {
+    "2015": "S1401_C05_007E",
+    "2016": "S1401_C05_007E",
+    "2017": "S1401_C05_007E",
+    "2018": "S1401_C05_007E",
+    "2019": "S1401_C05_007E",
+    "2020": "S1401_C05_007E",
+    "2021": "S1401_C05_007E",
+    "2022": "S1401_C05_007E",
+    "2023": "S1401_C05_007E",
+    "2024": "S1401_C05_007E"
+   }
+  },
+  "pct_student_private_9_12_here": {
+   "table": "S1401",
+   "row": "Percent in private school \u203a Population 3 years and over enrolled in school \u203a Kindergarten to 12th grade \u203a High school: grade 9 to grade 12",
+   "years": {
+    "2011": "S1401_C03_007E",
+    "2012": "S1401_C03_007E",
+    "2013": "S1401_C03_007E",
+    "2014": "S1401_C03_007E",
+    "2015": "S1401_C06_007E",
+    "2016": "S1401_C06_007E",
+    "2017": "S1401_C06_007E",
+    "2018": "S1401_C06_007E",
+    "2019": "S1401_C06_007E",
+    "2020": "S1401_C06_007E",
+    "2021": "S1401_C06_007E",
+    "2022": "S1401_C06_007E",
+    "2023": "S1401_C06_007E",
+    "2024": "S1401_C06_007E"
+   }
+  },
+  "student_undergrad_here": {
+   "table": "S1401",
+   "row": "In private school \u203a Population 3 years and over enrolled in school \u203a College, undergraduate",
+   "years": {
+    "2017": "S1401_C05_008E",
+    "2018": "S1401_C05_008E",
+    "2019": "S1401_C05_008E",
+    "2020": "S1401_C05_008E",
+    "2021": "S1401_C05_008E",
+    "2022": "S1401_C05_008E",
+    "2023": "S1401_C05_008E",
+    "2024": "S1401_C05_008E"
+   }
+  },
+  "pct_student_undergrad_here": {
+   "table": "S1401",
+   "row": "Percent in private school \u203a Population 3 years and over enrolled in school \u203a College, undergraduate",
+   "years": {
+    "2011": "S1401_C03_008E",
+    "2012": "S1401_C03_008E",
+    "2017": "S1401_C06_008E",
+    "2018": "S1401_C06_008E",
+    "2019": "S1401_C06_008E",
+    "2020": "S1401_C06_008E",
+    "2021": "S1401_C06_008E",
+    "2022": "S1401_C06_008E",
+    "2023": "S1401_C06_008E",
+    "2024": "S1401_C06_008E"
+   }
+  }
+ }
+}

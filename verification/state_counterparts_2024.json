@@ -1,0 +1,134 @@
+{
+  "database": "us_federal_20261213_r2.db",
+  "run_at_utc": "2026-12-30T21:54:13Z",
+  "metrics_matching_everywhere": 18,
+  "of": 18,
+  "metrics": {
+    "bachelors+": {
+      "table": "DP02",
+      "variable": "DP02_0068PE",
+      "n": 51,
+      "est_ok": 51,
+      "med_moe_ratio": 0.967
+    },
+    "divorced": {
+      "table": "S1201",
+      "variable": "S1201_C04_016E",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 0.9
+    },
+    "graduate+": {
+      "table": "DP02",
+      "variable": "DP02_0066PE",
+      "n": 51,
+      "est_ok": 51,
+      "med_moe_ratio": 1.0
+    },
+    "high_school+": {
+      "table": "DP02",
+      "variable": "DP02_0067PE",
+      "n": 51,
+      "est_ok": 51,
+      "med_moe_ratio": 1.0
+    },
+    "income_below_poverty_level": {
+      "table": "S1701",
+      "variable": "S1701_C03_001E",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 1.0
+    },
+    "never_married": {
+      "table": "S1201",
+      "variable": "S1201_C06_016E",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 0.85
+    },
+    "now_married": {
+      "table": "S1201",
+      "variable": "S1201_C02_016E",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 0.8
+    },
+    "pct_english_speaking": {
+      "table": "DP02",
+      "variable": "DP02_0113PE",
+      "n": 51,
+      "est_ok": 51,
+      "med_moe_ratio": 1.0
+    },
+    "pct_student_private_9_12_here": {
+      "table": "S1401",
+      "variable": "S1401_C06_007E",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 0.954
+    },
+    "pct_student_undergrad_here": {
+      "table": "S1401",
+      "variable": "S1401_C06_008E",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 0.971
+    },
+    "pct_unmarried_households": {
+      "table": "DP02",
+      "variable": "DP02_0004PE",
+      "n": 51,
+      "est_ok": 51,
+      "med_moe_ratio": 1.0
+    },
+    "percent_renters_here": {
+      "table": "DP04",
+      "variable": "DP04_0047PE",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 0.914
+    },
+    "separated": {
+      "table": "S1201",
+      "variable": "S1201_C05_016E",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 0.6
+    },
+    "student_private_9_12_here": {
+      "table": "S1401",
+      "variable": "S1401_C05_007E",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 0.962
+    },
+    "student_undergrad_here": {
+      "table": "S1401",
+      "variable": "S1401_C05_008E",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 1.002
+    },
+    "unemployed": {
+      "table": "DP03",
+      "variable": "DP03_0009PE",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 1.0
+    },
+    "widowed": {
+      "table": "S1201",
+      "variable": "S1201_C03_016E",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 0.8
+    },
+    "work_commute": {
+      "table": "DP03",
+      "variable": "DP03_0025E",
+      "n": 52,
+      "est_ok": 52,
+      "med_moe_ratio": 1.483
+    }
+  }
+}

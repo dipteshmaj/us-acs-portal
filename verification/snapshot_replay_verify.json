@@ -1,0 +1,64 @@
+{
+  "snapshot_version": "v2026.12.13-r2",
+  "snapshot_db_sha256": "5a011f92da374906f22e1122aec6336f98070dff49ddf5113897d9f725c3c616",
+  "verified_at_utc": "2026-12-30T21:39:15Z",
+  "page_accounting": {
+    "page_size": 4096,
+    "page_count": 212121,
+    "freelist_count": 0,
+    "total_mib": 828.5977,
+    "buckets_pages": {
+      "acs5": 149994,
+      "census_shapes": 50272,
+      "irs_soi": 9849,
+      "census_geo": 1760,
+      "federal_meta": 175,
+      "sqlite_internal": 71
+    },
+    "buckets_mib": {
+      "acs5": 585.9141,
+      "census_shapes": 196.375,
+      "irs_soi": 38.4727,
+      "census_geo": 6.875,
+      "federal_meta": 0.6836,
+      "sqlite_internal": 0.2773
+    },
+    "internal_detail_pages": {
+      "sqlite_schema": 71
+    }
+  },
+  "workloads": {
+    "MA_01001_02791": {
+      "rows": 668,
+      "cols": 2325,
+      "bytes": 5954126,
+      "sha256": "730adbce7c3dbc09f075a5face625b83bff749480fdcb9067dd8eabde5d909fb",
+      "sha256_prefix12": "730adbce7c3d",
+      "elapsed_s": 0.47
+    },
+    "CA_90001_96162": {
+      "rows": 2454,
+      "cols": 2325,
+      "bytes": 19930082,
+      "sha256": "e13e87eca63ec2dbbc56cbf814a53c76ee3a59d947164d673a5938360e0991c7",
+      "sha256_prefix12": "e13e87eca63e",
+      "elapsed_s": 1.66
+    },
+    "National_00000_99999": {
+      "rows": 39522,
+      "cols": 2325,
+      "bytes": 337320636,
+      "sha256": "d403b4703a182df7b27178888e9d23d314a55ba8ebde7327fbcba35ee36c80d8",
+      "sha256_prefix12": "d403b4703a18",
+      "elapsed_s": 29.36
+    },
+    "Cities_Federal_all": {
+      "rows": 32566,
+      "cols": 1799,
+      "bytes": 206119467,
+      "sha256": "5a269d31b7bec4a755c2acc8e2eafa1d24e0b351a061aa15606f84a6060c5357",
+      "sha256_prefix12": "5a269d31b7be",
+      "elapsed_s": 17.4
+    }
+  }
+}

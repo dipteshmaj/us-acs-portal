@@ -1,0 +1,392 @@
+{
+  "irs_all_years": {
+    "2004": {
+      "n_zips": 38563,
+      "in_zcta20": 33218,
+      "pct_zips_in_zcta20": 86.14,
+      "pct_returns_in_zcta20": 98.4852,
+      "unmatched_returns": 1954235,
+      "med_avg_agi": 36623,
+      "med_avg_wages": 32701,
+      "med_avg_interest": 1172,
+      "med_avg_dividends": 1562
+    },
+    "2005": {
+      "n_zips": 38499,
+      "in_zcta20": 33269,
+      "pct_zips_in_zcta20": 86.42,
+      "pct_returns_in_zcta20": 98.5134,
+      "unmatched_returns": 1940968,
+      "med_avg_agi": 38617,
+      "med_avg_wages": 33772,
+      "med_avg_interest": 1391,
+      "med_avg_dividends": 1833
+    },
+    "2006": {
+      "n_zips": 38279,
+      "in_zcta20": 33120,
+      "pct_zips_in_zcta20": 86.52,
+      "pct_returns_in_zcta20": 98.9385,
+      "unmatched_returns": 1335330,
+      "med_avg_agi": 45932,
+      "med_avg_wages": 39148,
+      "med_avg_interest": 2252,
+      "med_avg_dividends": 3232
+    },
+    "2007": {
+      "n_zips": 38543,
+      "in_zcta20": 33338,
+      "pct_zips_in_zcta20": 86.5,
+      "pct_returns_in_zcta20": 98.509,
+      "unmatched_returns": 2223807,
+      "med_avg_agi": 38008,
+      "med_avg_wages": 36361,
+      "med_avg_interest": 2262,
+      "med_avg_dividends": 3357
+    },
+    "2008": {
+      "n_zips": 28910,
+      "in_zcta20": 26332,
+      "pct_zips_in_zcta20": 91.08,
+      "pct_returns_in_zcta20": 98.7028,
+      "unmatched_returns": 1785784,
+      "med_avg_agi": 44036,
+      "med_avg_wages": null,
+      "med_avg_interest": null,
+      "med_avg_dividends": null
+    },
+    "2009": {
+      "n_zips": 27812,
+      "in_zcta20": 27780,
+      "pct_zips_in_zcta20": 99.88,
+      "pct_returns_in_zcta20": 99.9798,
+      "unmatched_returns": 27168,
+      "med_avg_agi": 43528,
+      "med_avg_wages": 37950,
+      "med_avg_interest": 1873,
+      "med_avg_dividends": 2413
+    },
+    "2010": {
+      "n_zips": 27786,
+      "in_zcta20": 27778,
+      "pct_zips_in_zcta20": 99.97,
+      "pct_returns_in_zcta20": 99.9982,
+      "unmatched_returns": 2477,
+      "med_avg_agi": 45134,
+      "med_avg_wages": 38488,
+      "med_avg_interest": 1561,
+      "med_avg_dividends": 2684
+    },
+    "2011": {
+      "n_zips": 27787,
+      "in_zcta20": 27782,
+      "pct_zips_in_zcta20": 99.98,
+      "pct_returns_in_zcta20": 99.9991,
+      "unmatched_returns": 1294,
+      "med_avg_agi": 45540,
+      "med_avg_wages": 39011,
+      "med_avg_interest": 1108,
+      "med_avg_dividends": 2246
+    },
+    "2012": {
+      "n_zips": 27718,
+      "in_zcta20": 27714,
+      "pct_zips_in_zcta20": 99.99,
+      "pct_returns_in_zcta20": 99.9994,
+      "unmatched_returns": 810,
+      "med_avg_agi": 47938,
+      "med_avg_wages": 40088,
+      "med_avg_interest": 978,
+      "med_avg_dividends": 2766
+    },
+    "2013": {
+      "n_zips": 27688,
+      "in_zcta20": 27686,
+      "pct_zips_in_zcta20": 99.99,
+      "pct_returns_in_zcta20": 99.9996,
+      "unmatched_returns": 560,
+      "med_avg_agi": 48492,
+      "med_avg_wages": 40797,
+      "med_avg_interest": 869,
+      "med_avg_dividends": 2627
+    },
+    "2014": {
+      "n_zips": 27685,
+      "in_zcta20": 27682,
+      "pct_zips_in_zcta20": 99.99,
+      "pct_returns_in_zcta20": 99.9993,
+      "unmatched_returns": 970,
+      "med_avg_agi": 50386,
+      "med_avg_wages": 42087,
+      "med_avg_interest": 805,
+      "med_avg_dividends": 3144
+    },
+    "2015": {
+      "n_zips": 27681,
+      "in_zcta20": 27675,
+      "pct_zips_in_zcta20": 99.98,
+      "pct_returns_in_zcta20": 99.9951,
+      "unmatched_returns": 7130,
+      "med_avg_agi": 51123,
+      "med_avg_wages": 43221,
+      "med_avg_interest": 796,
+      "med_avg_dividends": 3059
+    },
+    "2016": {
+      "n_zips": 29872,
+      "in_zcta20": 29813,
+      "pct_zips_in_zcta20": 99.8,
+      "pct_returns_in_zcta20": 99.9775,
+      "unmatched_returns": 32640,
+      "med_avg_agi": 50792,
+      "med_avg_wages": 43522,
+      "med_avg_interest": 777,
+      "med_avg_dividends": 3050
+    },
+    "2017": {
+      "n_zips": 27658,
+      "in_zcta20": 27655,
+      "pct_zips_in_zcta20": 99.99,
+      "pct_returns_in_zcta20": 99.9959,
+      "unmatched_returns": 5970,
+      "med_avg_agi": 53168,
+      "med_avg_wages": 45303,
+      "med_avg_interest": 819,
+      "med_avg_dividends": 3438
+    },
+    "2018": {
+      "n_zips": 27556,
+      "in_zcta20": 27553,
+      "pct_zips_in_zcta20": 99.99,
+      "pct_returns_in_zcta20": 99.9961,
+      "unmatched_returns": 5830,
+      "med_avg_agi": 55978,
+      "med_avg_wages": 47108,
+      "med_avg_interest": 949,
+      "med_avg_dividends": 3790
+    },
+    "2019": {
+      "n_zips": 27593,
+      "in_zcta20": 27590,
+      "pct_zips_in_zcta20": 99.99,
+      "pct_returns_in_zcta20": 99.9962,
+      "unmatched_returns": 5840,
+      "med_avg_agi": 56871,
+      "med_avg_wages": 48264,
+      "med_avg_interest": 1188,
+      "med_avg_dividends": 3967
+    },
+    "2020": {
+      "n_zips": 27642,
+      "in_zcta20": 27639,
+      "pct_zips_in_zcta20": 99.99,
+      "pct_returns_in_zcta20": 99.9962,
+      "unmatched_returns": 5910,
+      "med_avg_agi": 58379,
+      "med_avg_wages": 48930,
+      "med_avg_interest": 995,
+      "med_avg_dividends": 3566
+    },
+    "2021": {
+      "n_zips": 27603,
+      "in_zcta20": 27600,
+      "pct_zips_in_zcta20": 99.99,
+      "pct_returns_in_zcta20": 99.9963,
+      "unmatched_returns": 5730,
+      "med_avg_agi": 64986,
+      "med_avg_wages": 52546,
+      "med_avg_interest": 712,
+      "med_avg_dividends": 4286
+    },
+    "2022": {
+      "n_zips": 27588,
+      "in_zcta20": 27585,
+      "pct_zips_in_zcta20": 99.99,
+      "pct_returns_in_zcta20": 99.9963,
+      "unmatched_returns": 5750,
+      "med_avg_agi": 68342,
+      "med_avg_wages": 56832,
+      "med_avg_interest": 856,
+      "med_avg_dividends": 4374
+    },
+    "2023": {
+      "n_zips": 27689,
+      "in_zcta20": 27682,
+      "pct_zips_in_zcta20": 99.97,
+      "pct_returns_in_zcta20": 99.9764,
+      "unmatched_returns": 36650,
+      "med_avg_agi": 70851,
+      "med_avg_wages": 60103,
+      "med_avg_interest": 2195,
+      "med_avg_dividends": 5421
+    }
+  },
+  "zip_keys": {
+    "union": 39522,
+    "acs": 33971,
+    "irs": 38977,
+    "gazetteer": 34432,
+    "all_three": 33601,
+    "acs_and_gazetteer_only": 370,
+    "irs_and_gazetteer_only": 286,
+    "acs_and_irs_only": 0,
+    "irs_only": 5090,
+    "acs_only": 0,
+    "gazetteer_only": 175,
+    "irs_without_acs": 5376
+  },
+  "state_overlap_audit": {
+    "overlap_all_keys": 33887,
+    "both_nonnull": 33786,
+    "gaz_null_state": 101,
+    "irs_null_state": 0,
+    "disagree_count": 14,
+    "disagree_sample": [
+      [
+        "03579",
+        "23",
+        "33"
+      ],
+      [
+        "42223",
+        "47",
+        "21"
+      ],
+      [
+        "56219",
+        "46",
+        "27"
+      ],
+      [
+        "57648",
+        "38",
+        "46"
+      ],
+      [
+        "72338",
+        "47",
+        "05"
+      ]
+    ]
+  },
+  "spatial_albers_audit": {
+    "Orlando": {
+      "place_pop": 319758,
+      "pos_area_zctas": 23,
+      "pos_area_pop": 814535,
+      "pos_area_pct_diff": 154.7,
+      "maj50_zctas": 7,
+      "maj50_pop": 150684,
+      "maj50_pct_diff": -52.9
+    },
+    "Miami": {
+      "place_pop": 459745,
+      "pos_area_zctas": 26,
+      "pos_area_pop": 740954,
+      "pos_area_pct_diff": 61.2,
+      "maj50_zctas": 14,
+      "maj50_pop": 363804,
+      "maj50_pct_diff": -20.9
+    }
+  },
+  "independent_csv_oracle": {
+    "zip_csv_width": 2325,
+    "range_endpoints_inclusive": true,
+    "delivered_01001_matches_raw_sql": true,
+    "conflicting_state_key": {
+      "zip": "03579",
+      "gaz_fips": "23",
+      "irs_fips": "33",
+      "emitted_state": "ME",
+      "st24_match": true,
+      "st15_match": true
+    }
+  },
+  "csv_edge_cases": {
+    "passed": 9,
+    "of": 9,
+    "cases": [
+      {
+        "case": "both ends of a range are included",
+        "first": "01001",
+        "last": "01005",
+        "rows": 5,
+        "ends_included": true,
+        "values_compared": 11610,
+        "mismatches": 0
+      },
+      {
+        "case": "Gazetteer and IRS disagree on the state",
+        "first": "03579",
+        "last": "03579",
+        "rows": 1,
+        "ends_included": true,
+        "values_compared": 2322,
+        "mismatches": 0
+      },
+      {
+        "case": "Puerto Rico (ACS but no IRS)",
+        "first": "00601",
+        "last": "00601",
+        "rows": 1,
+        "ends_included": true,
+        "values_compared": 2322,
+        "mismatches": 0
+      },
+      {
+        "case": "IRS only",
+        "first": "00501",
+        "last": "00501",
+        "rows": 1,
+        "ends_included": true,
+        "values_compared": 2322,
+        "mismatches": 0
+      },
+      {
+        "case": "Gazetteer only",
+        "first": "00604",
+        "last": "00604",
+        "rows": 1,
+        "ends_included": true,
+        "values_compared": 2322,
+        "mismatches": 0
+      },
+      {
+        "case": "ZCTA retired after 2010",
+        "first": "00936",
+        "last": "00936",
+        "rows": 1,
+        "ends_included": true,
+        "values_compared": 2322,
+        "mismatches": 0
+      },
+      {
+        "case": "city no longer in the 2024 boundaries",
+        "first": "0205200",
+        "last": "0205200",
+        "rows": 1,
+        "ends_included": true,
+        "values_compared": 1792,
+        "mismatches": 0
+      },
+      {
+        "case": "Nashua, NH",
+        "first": "3350260",
+        "last": "3350260",
+        "rows": 1,
+        "ends_included": true,
+        "values_compared": 1792,
+        "mismatches": 0
+      },
+      {
+        "case": "Pittsburgh, PA",
+        "first": "4261000",
+        "last": "4261000",
+        "rows": 1,
+        "ends_included": true,
+        "values_compared": 1792,
+        "mismatches": 0
+      }
+    ]
+  }
+}
